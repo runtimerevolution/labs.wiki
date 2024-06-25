@@ -1,6 +1,6 @@
 Welcome to the labs wiki!
 
-#Tokenization
+[[Home/Tokenization]]
 
 [[Model Training|Training]]
 
