@@ -61,14 +61,14 @@ Image from https://qdrant.tech/articles/what-are-embeddings/
    - embed-multilingual-v2.0
    - embed-multilingual-v3.0
 
-3. **[Ollama](https://ollama.com/blog/embedding-models)**:
+3. **[Anthropic](https://docs.anthropic.com/en/docs/embeddings)**:
    - **Voyage AI**: While Anthropic itself doesn't provide embeddings, Voyage AI offers a wide variety of options. Their models consider factors like dataset size, architecture, inference performance, and customization.
    - voyage-large-2
    - voyage-code-2
    - voyage-2
    - voyage-lite-02-instruct
 
-4. **Ollama**:
+4. **[Ollama](https://ollama.com/blog/embedding-models)**:
    - mxbai-embed-large
    - nomic-embed-text
    - all-minilm
@@ -194,13 +194,23 @@ Instances with an attribution score of 0 (indicating retrieval failure) can be e
 # References
 
 (1) Getting Started With Embeddings - Hugging Face. https://huggingface.co/blog/getting-started-with-embeddings.
+
 (2) What are embeddings in machine learning? | Cloudflare. https://www.cloudflare.com/learning/ai/what-are-embeddings/.
+
 (3) Embeddings in Machine Learning: Types, Models & Best Practices. https://swimm.io/learn/large-language-models/embeddings-in-machine-learning-types-models-and-best-practices.
+
 (4) The Full Guide to Embeddings in Machine Learning | Encord. https://encord.com/blog/embeddings-machine-learning/.
+
 (5) Understanding Word Embeddings: The Building Blocks of NLP and GPTs. https://www.freecodecamp.org/news/understanding-word-embeddings-the-building-blocks-of-nlp-and-gpts/.
+
 (6) Word Embedding Methods in Natural Language Processing: a Review. https://doaj.org/article/918fe89bfb7a472fa1ac48c6a8c5d212.
+
 (7) Introducing text and code embeddings | OpenAI. https://openai.com/blog/introducing-text-and-code-embeddings/.
+
 (8) Understanding Encoders and Embeddings in Large Language Models ... - Medium. https://medium.com/@sharifghafforov00/understanding-encoders-and-embeddings-in-large-language-models-llms-1e81101b2f87.
+
 (9) Neural Network Embeddings Explained - Towards Data Science. https://towardsdatascience.com/neural-network-embeddings-explained-4d028e6f0526.
+
 (10) https://openai.com/_next/static/chunks/1420.023ea14fc18e2250.js%29.
+
 (11) [Mastering RAG: How to Select an Embedding Model] (https://www.rungalileo.io/blog/mastering-rag-how-to-select-an-embedding-model)
