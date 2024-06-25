@@ -4,4 +4,4 @@ Welcome to the labs wiki!
 
 [[Model Training|Training]]
 
-[[Fine Tuning]]
+[[Model Fine Tuning|Fine Tuning]]
