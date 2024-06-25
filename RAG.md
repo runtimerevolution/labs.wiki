@@ -12,7 +12,7 @@ Image from https://docs.llamaindex.ai/en/stable/getting_started/concepts/
  Standard LLMs (Large Language Models) generate text based solely on their training data and the prompts they receive. They do not have access to external databases or real-time information, which can lead to inaccuracies or outdated content. For instance, a standard LLM trained up until 2021 won't be able to provide information on events or developments that occurred after that time.
  In contrast, a RAG system dynamically incorporates relevant external information at the time of query. This means it can provide more accurate and current responses by pulling in real-time data or the latest information from a designated corpus. This retrieval step ensures that the generative process is informed by the most relevant and recent information available, thereby improving the quality and reliability of the output.
 
-# Benefits of Combining Retrieval with Generation**
+# Benefits of Combining Retrieval with Generation
 1. **Improved Accuracy**: By accessing external sources, RAG systems can correct or update information that may be outdated or inaccurate in the generative model's training data.
 2. **Enhanced Relevance**: Retrieval mechanisms ensure that the generated responses are directly relevant to the user's query, drawing on specific, contextual information from a large corpus.
 3. **Scalability**: Instead of retraining a model to update its knowledge, a RAG system can dynamically access and use the latest data, making it easier to scale and keep up-to-date.
