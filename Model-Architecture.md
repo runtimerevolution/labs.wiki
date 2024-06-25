@@ -3,6 +3,11 @@ When selecting a model for working with Large Language Models (LLMs), there are 
 # 1. Transformer-Based Models
 
   Transformer-based models, such as OpenAI's GPT (Generative Pre-trained Transformer) series, are among the most popular and powerful LLMs. They utilize self-attention mechanisms to process input data in parallel, allowing them to capture long-range dependencies and relationships in text effectively. Transformer-based models are suitable for a wide range of natural language processing tasks, including text generation, summarization, translation, and question answering. Consider factors such as model size, computational resources required for training and inference, and performance on specific tasks when choosing a transformer-based model.
+
+![image](https://github.com/runtimerevolution/labs/assets/112856862/32a1a6c5-b6a8-4285-a300-0b27c9106a03)
+![image](https://github.com/runtimerevolution/labs/assets/112856862/26a4360d-5312-4c8d-9f95-15e9556e561f)
+Image from https://jalammar.github.io/illustrated-transformer/
+
        Examples:
 
        - GPT-3 (Generative Pre-trained Transformer 3) by OpenAI
@@ -12,6 +17,9 @@ When selecting a model for working with Large Language Models (LLMs), there are 
 # 2. Recurrent Neural Network (RNN) Models
   
   RNN-based models, such as LSTM (Long Short-Term Memory) and GRU (Gated Recurrent Unit), are capable of capturing sequential dependencies in text data over time. They are particularly effective for tasks involving sequential data, such as language modeling and text generation. RNN-based models are suitable for tasks where the temporal order of data is important, such as sequence prediction, language modeling, and text generation. Consider factors such as model architecture, training stability, and performance on sequential tasks when selecting an RNN-based model.
+
+![image](https://github.com/runtimerevolution/labs/assets/112856862/80cb92fd-9688-425d-8ac1-49d7c900ad1a)
+
        Examples:
 
        - LSTM (Long Short-Term Memory) models https://medium.com/@rebeen.jaff/what-is-lstm-introduction-to-long-short-term-memory-66bd3855b9ce
@@ -30,7 +38,7 @@ When selecting a model for working with Large Language Models (LLMs), there are 
          https://blog.invgate.com/gpt-3-vs-bert#:~:text=However%2C%20due%20to%20their%20differences,for%20sentiment%20analysis%20or%20NLU.
        - Transformer-XL by Google Brain https://huggingface.co/docs/transformers/en/model_doc/transfo-xl
 
-#4. Memory-Augmented Models
+# 4. Memory-Augmented Models
   
   Memory-augmented models, such as the Neural Turing Machine (NTM) and the Differentiable Neural Computer (DNC), incorporate external memory modules to store and retrieve information dynamically during processing. These models are capable of learning and reasoning over structured data more effectively. Memory-augmented models are suitable for tasks requiring complex reasoning and symbolic manipulation, such as question answering and algorithmic problem solving. Consider factors such as memory capacity, read/write operations, and performance on memory-intensive tasks when selecting a memory-augmented model.
        Examples:
