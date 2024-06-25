@@ -24,25 +24,25 @@ Image from https://qdrant.tech/articles/what-are-embeddings/
 # **Commonly used embeddings for natural language and coding**
 
 1. **Word2Vec**:
-   - Developed by Google, Word2Vec employs neural networks to generate word embeddings. It processes a large text corpus and outputs high-quality word vectors⁵.
+   - Developed by Google, Word2Vec employs neural networks to generate word embeddings. It processes a large text corpus and outputs high-quality word vectors<sup>9</sup>.
 
 2. **GloVe (Global Vectors for Word Representation)**:
-   - GloVe is another popular word embedding technique. It captures global statistical information from the co-occurrence matrix of words in a corpus³.
+   - GloVe is another popular word embedding technique. It captures global statistical information from the co-occurrence matrix of words in a corpus<sup>7</sup>.
 
 3. **FastText**:
-   - FastText extends Word2Vec by considering subword information (character n-grams). It's useful for handling out-of-vocabulary words and morphologically rich languages¹.
+   - FastText extends Word2Vec by considering subword information (character n-grams). It's useful for handling out-of-vocabulary words and morphologically rich languages<sup>5</sup>.
 
 4. **Doc2Vec**:
-   - Doc2Vec creates document embeddings by extending Word2Vec to include paragraph vectors. It captures the meaning of entire documents or paragraphs¹.
+   - Doc2Vec creates document embeddings by extending Word2Vec to include paragraph vectors. It captures the meaning of entire documents or paragraphs<sup>5</sup>.
 
 5. **BERT (Bidirectional Encoder Representations from Transformers)**:
-   - BERT, a transformer-based model, produces contextualized word embeddings. It's pre-trained on a large corpus and fine-tuned for specific tasks¹.
+   - BERT, a transformer-based model, produces contextualized word embeddings. It's pre-trained on a large corpus and fine-tuned for specific tasks<sup>5</sup>.
 
 6. **Graph Embeddings (Graph Neural Networks)**:
-   - For graph-structured data (e.g., social networks, knowledge graphs), graph embeddings capture relationships between nodes. Graph neural networks (GNNs) create these embeddings¹.
+   - For graph-structured data (e.g., social networks, knowledge graphs), graph embeddings capture relationships between nodes. Graph neural networks (GNNs) create these embeddings<sup>5</sup>.
 
 7. **Code Embeddings**:
-   - Code embeddings are essential for understanding and searching code. Models like OpenAI's text-similarity and code-search engines provide relevant code embeddings¹.
+   - Code embeddings are essential for understanding and searching code. Models like OpenAI's text-similarity and code-search engines provide relevant code embeddings<sup>5</sup>.
 
 
 # **Practical embeddings associated with each of the platforms provided in Langchain**
