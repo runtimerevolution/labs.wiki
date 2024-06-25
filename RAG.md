@@ -26,15 +26,29 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
   2. Indexing
   3. Storing
   4. Querying
-     1. A retriever defines how to efficiently retrieve relevant context from an index when given a query.
-          **Semantic Similarity Search** -> take the documents that are most similar to the query in the embedding space; you may miss out on diverse information.
+     A ****retriever**** defines how to efficiently retrieve relevant context from an index when given a query.
+          1. **Semantic Similarity Search**: take the documents that are most similar to the query in the embedding space; you may miss out on diverse information.
 
-          **Maximum Marginal Relevance (MMR)** -> we send a query in, and then we initially get back a set of responses, with 'fetch_k' being a param that we can control in order to determine how many responses we get. This is based solely on semantic similarity. From there, we then work with that smaller set of docs and optimize for not only the most relevant ones, based on semantic similarity, but also ones that are diverse. And from that set of docs, we choose a final 'k' to return to the user. 
+          2. **Maximum Marginal Relevance (MMR)**: we send a query in, and then we initially get back a set of responses, with 'fetch_k' being a param that we can control in order to determine how many responses we get. This is based solely on semantic similarity. From there, we then work with that smaller set of docs and optimize for not only the most relevant ones, based on semantic similarity, but also ones that are diverse. And from that set of docs, we choose a final 'k' to return to the user. 
 
-          **SelfQuery** -> useful when you get questions that aren't solely about the content that you want to look up semantically, but also include some mention of some metadata that you want to do a filter on. we use the LLM itself to split that original question into two separate things, a filter and a search term. (Most vector stores support a metadata filter)
+          3. **SelfQuery**: useful when you get questions that aren't solely about the content that you want to look up semantically, but also include some mention of some metadata that you want to do a filter on. we use the LLM itself to split that original question into two separate things, a filter and a search term. (Most vector stores support a metadata filter)
 
-          **Compression** -> can be useful to really pull out only the most relevant bits of the retrieved passages. For example, when asking a question, you get back the whole document that was stored, even if only the first one or two sentences are the relevant parts. With compression, you can then run all those documents through a LLM and extract the most relevant segments and then pass only the most relevant segments into a final LLM call. This cames at the cost of making more calls to the LLM, but it's also really good for focusing the final answer on only the most important things.
+          4. **Compression**: can be useful to really pull out only the most relevant bits of the retrieved passages. For example, when asking a question, you get back the whole document that was stored, even if only the first one or two sentences are the relevant parts. With compression, you can then run all those documents through a LLM and extract the most relevant segments and then pass only the most relevant segments into a final LLM call. This cames at the cost of making more calls to the LLM, but it's also really good for focusing the final answer on only the most important things.
   5. Evaluation
+
+# RAG approaches
+
+**Naive approach**
+![image info](images/rag_naive.png)
+
+**Agent approach**
+![image info](images/rag_agent_retrieval.png)
+
+**Guardrails approach**
+![image info](images/rag_guardrails.png)
+
+**Knowledge graph approach**
+![image info](images/rag_knowledge_graph.png)
 
 
 (1) "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks" [Original paper on RAG by Facebook AI](https://arxiv.org/abs/2005.11401)
@@ -54,3 +68,5 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 (8) IBM Research Blog - An article explaining what RAG is and how it improves LLM-generated responses. [Read more](https://research.ibm.com/blog/retrieval-augmented-generation-RAG).
 
 (9) Azure AI Search | Microsoft Learn - An overview of RAG and its integration with generative AI in the Azure platform. [Read more](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview).
+
+(10) High-Level Concepts (RAG). (https://docs.llamaindex.ai/en/stable/getting_started/concepts/)
