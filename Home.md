@@ -2,6 +2,6 @@ Welcome to the labs wiki!
 
 [[Tokenization]]
 
-[[Model Training|Training]]
+[[Training||Model Training]]
 
-[[Model Fine Tuning|Fine Tuning]]
+[[Fine Tuning|Model Fine Tuning]]
