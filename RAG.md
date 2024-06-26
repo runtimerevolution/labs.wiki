@@ -42,19 +42,71 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 **Naive approach**
 
 ![image](https://github.com/runtimerevolution/labs/assets/112856862/dbe43ec5-c8e3-400c-b047-075a172a7608)
-Image from https://kx.com/blog/implementing-rag-with-kdb-ai-and-langchain/
 
 **Agent approach**
 
 ![image](https://github.com/runtimerevolution/labs/assets/112856862/e833ab3b-b597-4c76-87b2-8e5d29f05a39)
-Image from https://www.linkedin.com/posts/neilkanungo_an-agent-is-a-decision-making-engine-that-activity-7137868483370905600-m4It
 
 **Guardrails approach**
+
 ![image info](images/rag_guardrails.png)
 
 **Knowledge graph approach**
+
 ![image info](images/rag_knowledge_graph.png)
 
+Images from https://www.youtube.com/watch?v=twM_9CM_3RY
+
+# Graph databases in a Retrieval Augmented Generation (RAG)
+
+1. **Advantages of Graph Databases in RAG**:
+   - **Context-Rich Data Storage**: Graph databases store information in nodes and edges, capturing relationships and links between data points. This additional context is valuable for RAG.
+   - **Navigating Hierarchies**: Graph databases excel at representing hierarchical structures, making them suitable for scenarios where deep hierarchies need to be navigated.
+   - **Hidden Connections**: Graph databases reveal hidden connections between items, which can enhance the quality of generated responses.
+   - **Discovering Relationships**: Graph databases facilitate the discovery of relationships between items, aiding in generating relevant content.
+
+2. **Use Cases for RAG with Graph Databases**:
+   - **Recommendation Chatbot**:
+     - Graph databases can power recommendation systems by modeling user-item interactions and capturing preferences.
+     - The chatbot can provide personalized recommendations based on user queries.
+     - Example: Suggesting relevant products to users based on their preferences<sup>11</sup>.
+   - **AI-Augmented CRM (Customer Relationship Management)**:
+     - Graph databases allow modeling complex customer relationships.
+     - The chatbot can assist sales or support teams by providing context-aware responses about customer interactions.
+     - Example: Understanding the history of interactions with a specific customer<sup>11</sup>.
+   - **Behavior Analysis with Natural Language**:
+     - Graph databases enable analyzing correlations between data points.
+     - The chatbot can analyze customer behavior patterns using natural language queries.
+     - Example: Identifying trends or anomalies in customer behavior based on textual descriptions<sup>11</sup>.
+
+# Vector databases in a Retrieval Augmented Generation (RAG)
+
+1. **Knowledge Expansion**:
+   - **Scenario**: When you want to augment a large language model (LLM) with external data to improve contextuality and accuracy.
+   - **Why?**: Vector databases allow efficient access to vast information, expanding the LLM's knowledge base.
+   - **References**: ¹⁴
+
+2. **Customer Support Chatbots**:
+   - **Scenario**: Building chatbots that respond to customer queries.
+   - **Why?**: Vector search retrieves relevant passages from a knowledge base, enhancing chatbot responses.
+   - **References**: ⁵
+
+3. **Research Literature Review**:
+   - **Scenario**: Analyzing research papers to summarize developments in a field.
+   - **Why?**: RAG can extract key themes from a literature database using vector search.
+   - **References**: ⁵
+
+4. **Text Summarization and Classification**:
+   - **Scenario**: When summarizing or classifying text data.
+   - **Why?**: Vector databases aid in retrieving relevant content for summarization or classification tasks.
+   - **References**: ⁶
+
+5. **Sentiment Analysis**:
+   - **Scenario**: Analyzing sentiment in user-generated content.
+   - **Why?**: Vector databases help retrieve relevant examples for sentiment analysis.
+   - **References**: ⁶
+
+# References
 
 (1) "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks" [Original paper on RAG by Facebook AI](https://arxiv.org/abs/2005.11401)
 
@@ -75,3 +127,11 @@ Image from https://www.linkedin.com/posts/neilkanungo_an-agent-is-a-decision-mak
 (9) Azure AI Search | Microsoft Learn - An overview of RAG and its integration with generative AI in the Azure platform. [Read more](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview).
 
 (10) High-Level Concepts (RAG). (https://docs.llamaindex.ai/en/stable/getting_started/concepts/)
+
+(11) RAG with a Graph database | OpenAI Cookbook.(https://cookbook.openai.com/examples/rag_with_graph_db)
+
+(12) Improving RAG performance: Introducing GraphRAG - Lettria. (https://www.lettria.com/blogpost/improving-rag-performance-introducing-graphrag)
+
+(13) Graph Data Models for RAG Applications - Graph Database & Analytics. (https://neo4j.com/developer-blog/graph-data-models-rag-applications/)
+
+(14) Implementing Graph RAG with NebulaGraph. (https://www.nebula-graph.io/posts/implement_graph_rag_with_nebulagraph)
