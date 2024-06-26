@@ -45,3 +45,48 @@ When selecting a model for working with Large Language Models (LLMs), there are 
 For more information about the different types of models, check the [[Model Architecture]] page
 
 When picking a specific model, it's essential to evaluate its performance on relevant tasks, consider the computational resources required for training and inference, and assess any pre-trained versions available for transfer learning. Additionally, consider factors such as model interpretability, robustness to adversarial attacks, and alignment with our project's requirements and constraints.
+
+# Relevant LLMs in 2024
+
+In 2024, several large language models (LLMs) have emerged as leaders in their respective capabilities:
+
+1. **OpenAI’s GPT-4**: Known for its significant advancements in reasoning, image processing, and expanded context capabilities up to 25,000 words. GPT-4 excels in emotional intelligence, enabling empathetic interactions and generating inclusive, unbiased content.
+
+2. **Gemini by Google**: Features a unique Mixture-of-Experts (MoE) architecture with variants like Gemini Ultra, Pro, and Nano. It optimizes energy efficiency and adaptability, with Gemini 1.5 enhancing performance in multimodal tasks and benchmark assessments.
+
+3. **Cohere**: Noted for rapid text generation and precise sentiment analysis capabilities. Cohere excels in producing content promptly and analyzing emotional tones within text, catering to marketing and customer sentiment applications.
+
+4. **Falcon by Training Infrastructure Intelligence (TII)**: Recognized for its speed and accuracy with models like Falcon-40B and Falcon-7B. Utilizes innovative components such as Flash Attention and Multi-Query Attention Heads to achieve up to five times faster processing speeds compared to GPT-3.
+
+5. **Mixtral by Mistral AI**: Known for versatility in handling diverse NLP tasks such as essay writing, summarization, translation, and coding. Powered by a Sparse Mixture-of-Experts (SMoE) architecture, Mixtral offers cost-effective performance suitable for enterprise-level applications.
+
+6. **Llama by Meta**: Positioned as "The People’s LLM" for its accessibility and user-friendly interface. Llama models like Llama2 and Llama3 cater to customization needs with enhanced performance in contextual understanding and diverse language support.
+
+7. **Claude by Anthropic**: A new entrant known for its focus on safety and alignment in AI systems. Claude emphasizes robustness against unintended consequences and aims to enhance trust and reliability in AI applications.
+
+These models represent the forefront of LLM technology in 2024, each offering unique strengths ranging from advanced reasoning and emotional intelligence to efficiency and safety in AI deployment.
+
+
+# Comparative analysis of Claude 3 Opus, GPT-4, and Gemini 1.5 Pro
+
+1. **Performance in Specific Tasks:**
+   - **Coding and Evaluation:** GPT-4 Turbo excels in generating human-like code and engaging in meaningful dialogues, whereas Claude 3 Opus provides more detailed explanations and output samples, indicating stronger contextual understanding in coding tasks. Gemini 1.5 Pro's performance in coding tasks wasn't explicitly detailed but showed strengths in visual tasks.
+   - **Mathematical Reasoning:** Claude 3 Opus demonstrated high accuracy and detailed reasoning in mathematical problems, outperforming GPT-4 Turbo and Gemini 1.0 Pro, which showed inconsistencies in logical reasoning.
+   - **Commonsense Reasoning:** GPT-4 Turbo and Gemini 1.5 Pro generally performed better in commonsense reasoning compared to Claude 3 Opus, which struggled in this area.
+
+2. **IQ and Benchmarking:**
+   - Claude 3 Opus achieved the highest IQ score among the discussed models, highlighting its capability in specific cognitive tasks. GPT-4 Turbo and Gemini 1.5 Pro also showed competitive performance in various benchmarks, each having strengths in different domains such as language support and contextual understanding.
+
+3. **Launch Dates and Updates:**
+   - GPT-4 Turbo was launched in November 2023, whereas Claude 3 Opus and Gemini 1.5 Pro were launched in March 2024 and February 2024, respectively.
+
+4. **Context Window and Parameters:**
+   - GPT-4 Turbo and Gemini 1.5 Pro both had a context window of 128,000 tokens, while Claude 3 Opus had a larger window of 200,000 tokens. Parameters were estimated at 1.76 trillion for GPT-4 Turbo and 2 trillion for Claude 3 Opus, but Gemini 1.5 Pro's parameters weren't specified.
+
+5. **Specialized Capabilities:**
+   - Claude 3 Opus showed strengths in vision-related activities and specific benchmarks, indicating its potential in specialized AI tasks. GPT-4 Turbo demonstrated versatility across a wide range of tasks, while Gemini 1.5 Pro's strengths were noted in visual tasks and broader applications.
+
+6. **Accuracy and Understanding:**
+   - GPT-4 Turbo and Gemini 1.5 Pro generally displayed higher accuracy in common tasks like weight evaluation of two differerent materials and general knowledge tests compared to Claude 3 Opus, which occasionally showed inconsistencies in reasoning.
+
+In conclusion, while GPT-4 Turbo and Google Gemini 1.5 Pro exhibit strong general-purpose capabilities across various benchmarks and tasks, Claude 3 Opus excels in specialized areas such as vision-related tasks and specific cognitive challenges. Each model shows unique strengths and weaknesses, making them suitable for different applications depending on specific needs in AI development and deployment.
