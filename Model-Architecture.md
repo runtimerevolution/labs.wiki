@@ -27,8 +27,8 @@ Image from https://www.geeksforgeeks.org/introduction-to-recurrent-neural-networ
        - GRU (Gated Recurrent Unit) models https://medium.com/@anishnama20/understanding-gated-recurrent-unit-gru-in-deep-learning-2e54923f3e2
        - Seq2Seq (Sequence-to-Sequence) models
          https://sh-tsang.medium.com/review-empirical-evaluation-of-gated-recurrent-neural-networks-on-sequence-modeling-gru-2adb86559257
-
-         ![RNN-based models architecher ](image-1.png)
+         
+![image](https://github.com/runtimerevolution/labs/assets/58180573/09191411-1aeb-432d-9e09-3350b19e0987)
 
 # 3. Transformer + CNN Hybrid Models
 
