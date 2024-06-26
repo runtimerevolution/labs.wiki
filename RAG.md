@@ -40,10 +40,14 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 # RAG approaches
 
 **Naive approach**
-![image info](images/rag_naive.png)
+
+![image](https://github.com/runtimerevolution/labs/assets/112856862/dbe43ec5-c8e3-400c-b047-075a172a7608)
+Image from https://kx.com/blog/implementing-rag-with-kdb-ai-and-langchain/
 
 **Agent approach**
-![image info](images/rag_agent_retrieval.png)
+
+![image](https://github.com/runtimerevolution/labs/assets/112856862/e833ab3b-b597-4c76-87b2-8e5d29f05a39)
+Image from https://www.linkedin.com/posts/neilkanungo_an-agent-is-a-decision-making-engine-that-activity-7137868483370905600-m4It
 
 **Guardrails approach**
 ![image info](images/rag_guardrails.png)
