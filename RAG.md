@@ -99,21 +99,20 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 
 **Naive approach**
 
-![image](https://github.com/runtimerevolution/labs/assets/112856862/dbe43ec5-c8e3-400c-b047-075a172a7608)
+![image](https://raw.githubusercontent.com/runtimerevolution/labs/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/rag_naive.png)
 
 **Agent approach**
 
-![image](https://github.com/runtimerevolution/labs/assets/112856862/e833ab3b-b597-4c76-87b2-8e5d29f05a39)
+![image](https://raw.githubusercontent.com/runtimerevolution/labs/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/rag_agent_retrieval.png)
 
 **Guardrails approach**
 
-![image info](images/rag_guardrails.png)
+![image info](https://raw.githubusercontent.com/runtimerevolution/labs/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/rag_guardrails.png)
 
 **Knowledge graph approach**
 
-![image info](images/rag_knowledge_graph.png)
+![image info](https://github.com/runtimerevolution/labs/blob/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/rag_knowledge_graph.png)
 
-Images from https://www.youtube.com/watch?v=twM_9CM_3RY
 
 # Graph databases in a Retrieval Augmented Generation (RAG)
 
