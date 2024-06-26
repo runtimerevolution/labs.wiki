@@ -27,6 +27,7 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
   3. Storing
   4. Querying
      A ****retriever**** defines how to efficiently retrieve relevant context from an index when given a query.
+
           1. **Semantic Similarity Search**: take the documents that are most similar to the query in the embedding space; you may miss out on diverse information.
 
           2. **Maximum Marginal Relevance (MMR)**: we send a query in, and then we initially get back a set of responses, with 'fetch_k' being a param that we can control in order to determine how many responses we get. This is based solely on semantic similarity. From there, we then work with that smaller set of docs and optimize for not only the most relevant ones, based on semantic similarity, but also ones that are diverse. And from that set of docs, we choose a final 'k' to return to the user. 
