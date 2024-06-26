@@ -45,7 +45,7 @@ Image from https://qdrant.tech/articles/what-are-embeddings/
    - Code embeddings are essential for understanding and searching code. Models like OpenAI's text-similarity and code-search engines provide relevant code embeddings<sup>5</sup>.
 
 
-# **Practical embeddings associated with each of the platforms provided in Langchain**
+# **Practical embeddings associated with each of the platforms provided in [[Langchain]]**
 
 1. **[OpenAI](https://platform.openai.com/docs/models/embeddings)**:
    - text-embedding-3-small
