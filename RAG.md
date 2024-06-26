@@ -37,7 +37,29 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
        **Compression:** can be useful to really pull out only the most relevant bits of the retrieved passages. For example, when asking a question, you get back the whole document that was stored, even if only the first one or two sentences are the relevant parts. With compression, you can then run all those documents through a LLM and extract the most relevant segments and then pass only the most relevant segments into a final LLM call. This cames at the cost of making more calls to the LLM, but it's also really good for focusing the final answer on only the most important things.
   5. Evaluation
 
-**Techniques to improve the retrieval in RAG systems**
+# Methods for Q&A over Documents
+
+1. **Stuff method**
+- All of the retrieved documents are passed to the LLM at the same time.
+
+![image info](https://raw.githubusercontent.com/runtimerevolution/labs/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/QA_models.png)
+
+2. **Map reduce**
+- Each of the retrieved documents is passed to the LLM, then all the results are stuffed and passed to the final LLM.
+   - This method is slower than the stuff method.
+   - Because each retrieved document has little information and context, the end result may be worse than the stuff method.
+
+3. **Refine**
+- In this method, the first retrieved document is passed to the LLM. Then the result is joined together with the second document and passed again, and so on, until we have the result of the final document.
+- In other words, this method generates a response to the first retrieved document and then improves that answer iteratively based on the subsequent documents.
+   - This method generally produces a better result than the map reduce method, since it keeps adding new information to the response.
+
+4. **Map rerank**
+- With map rerank, all the retrieved documents are passed to the LLM, but in this case we ask the LLM to rank the passed documents according to their relevance compared to the question asked. Only the most relevant documents will be passed to the final LLM.
+   - This method may produce good results because it gets rid of noise introduced by irrelevant retrieved documents and produces an answer based only on relevant content.
+
+
+# Techniques to improve the retrieval in RAG systems
 
 1. **Clean Your Data**
 - Ensure data clarity and consistency for enhanced retrieval accuracy.
