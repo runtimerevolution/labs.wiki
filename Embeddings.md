@@ -61,13 +61,16 @@ Embeddings can represent a wide variety of objects and data types. Common exampl
       - Beneficial for specialized domains with rare terms (e.g., medical field).
       - Overcome limitations of Bag-of-Words (BOW) models.
 
-![image](https://miro.medium.com/v2/resize:fit:720/format:webp/1*SVdQ8bX8WmYwuT4AWdCUEw.png)
+<p align="center">
+  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*SVdQ8bX8WmYwuT4AWdCUEw.png">
+</p>
 
    - Multi-Vector Embeddings (ColBERT):
       - Late interaction models where query and document representations interact after encoding.
       - Efficient for large document collections due to pre-computed document representations.
-
-![image](https://miro.medium.com/v2/resize:fit:640/format:webp/1*4CR1-EQhkWmEd2qtlni1pA.png)
+<p align="center">
+  <img src="https://miro.medium.com/v2/resize:fit:640/format:webp/1*4CR1-EQhkWmEd2qtlni1pA.png">
+</p>
 
    - Long Context Embeddings:
       - Address challenges in embedding long documents.
@@ -83,7 +86,7 @@ Embeddings can represent a wide variety of objects and data types. Common exampl
       - Semantic understanding for code snippets and functionalities.
       - Models like OpenAI's text-embedding-3-small and jina-embeddings-v2-base-code facilitate code search and assistance.
 
-4. **How to Measure Embedding Performance**:
+2. **How to Measure Embedding Performance**:
    - Retrieval Metrics and MTEB Benchmark:
       - Retrieval metrics are used to evaluate the performance of embeddings.
       - The **Massive Text Embedding Benchmark (MTEB)** is widely recognized for this purpose.
@@ -127,12 +130,12 @@ The process of selecting an optimal embedding model for a Retrieval-Augmented Ge
 - Workflow for Model Evaluation
 
 A function is created to run various sweep parameters, testing different embedding models to identify the optimal one. Steps include:
-   - Loading the embedding model.
-   - Managing the vector index.
-   - Vectorizing chunks and adding them to the index.
-   - Loading the chain and defining tags.
-   - Preparing Galileo callback with metrics and tags.
-   - Running the chain with questions to generate answers.
+   1. Loading the embedding model.
+   2. Managing the vector index.
+   3. Vectorizing chunks and adding them to the index.
+   4. Loading the chain and defining tags.
+   5. Preparing Galileo callback with metrics and tags.
+   6. Running the chain with questions to generate answers.
 
 - Failure Analysis
 
