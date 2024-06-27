@@ -1,4 +1,4 @@
-An **embedding** is a numerical representation of a real-world object, such as words, images, or videos. These representations capture the semantic meaning of the object, making them useful for various applications.
+## An **embedding** is a numerical representation of a real-world object, such as words, images, or videos. These representations capture the semantic meaning of the object, making them useful for various applications.
 For example, consider a sentence like "What is the main benefit of voting?" We can create an embedding for this sentence, represented as a vector (e.g., [0.84, 0.42, ..., 0.02]). This vector encodes the meaning of the sentence.
 
 ![image](https://github.com/runtimerevolution/labs/assets/112856862/91097d1d-3e9d-4aac-b118-e443341760cc)
@@ -49,8 +49,17 @@ Embeddings can represent a wide variety of objects and data types. Common exampl
 
 
 # **Choosing the right embedding model**
+   - all-minilm
 
-1. **Types of embeddings**:
+# **Choosing the right embedding model**
+When choosing an embedding model for our project there are a few things one must take into consideration:
+
+1. ** The information we are inputting**:
+  - Depending on the type of information we our model will be receiving and/or will be trained with, we must choose the correct embedding. As we have discussed above, we can have from simple words, to entire documents, images and even relational data such as graphs;
+  - It might be relevant to also provide some context to the information received. For example with BERT encoding the model is firstly trained on a generic language data model, and then trained a second time with context information, like medical-info, law-related-information and so on (https://www.featureform.com/post/the-definitive-guide-to-embeddings)
+
+
+2. **Types of embeddings**:
    - Dense Embeddings:
       - Dense embeddings are continuous, real-valued vectors that capture overall semantic meaning.
       - Suitable for tasks like dense retrieval and semantic search.
