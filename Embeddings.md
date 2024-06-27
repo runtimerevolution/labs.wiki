@@ -48,69 +48,9 @@ Embeddings can represent a wide variety of objects and data types. Common exampl
    - Code embeddings are essential for understanding and searching code. Models like OpenAI's text-similarity and code-search engines provide relevant code embeddings<sup>5</sup>.
 
 
-# **Practical embeddings associated with each of the platforms provided in [[Langchain]]**
-
-1. **[OpenAI](https://platform.openai.com/docs/models/embeddings)**:
-   - text-embedding-3-small
-   - text-embedding-3-large
-   - text-embedding-ada-002
-
-2. **[Cohere](https://dashboard.cohere.com/playground/classify)**:
-   - embed-english-light-v2.0
-   - embed-english-light-v3.0
-   - embed-english-v2.0
-   - embed-english-v3.0
-   - embed-multilingual-light-v3.0
-   - embed-multilingual-v2.0
-   - embed-multilingual-v3.0
-
-3. **[Anthropic](https://docs.anthropic.com/en/docs/embeddings)**:
-   - **Voyage AI**: While Anthropic itself doesn't provide embeddings, Voyage AI offers a wide variety of options. Their models consider factors like dataset size, architecture, inference performance, and customization.
-   - voyage-large-2
-   - voyage-code-2
-   - voyage-2
-   - voyage-lite-02-instruct
-
-4. **[Ollama](https://ollama.com/blog/embedding-models)**:
-   - mxbai-embed-large
-   - nomic-embed-text
-   - all-minilm
-
 # **Choosing the right embedding model**
 
-1. **Role of Embeddings in AI Applications**:
-   - Question Answering (QA):
-      Embeddings encode questions and answers into high-dimensional vectors.
-      Enables efficient information retrieval for precise answers.
-   - Conversational Search:
-      Embeddings represent nuances in dynamic conversations.
-      Facilitates context-aware information retrieval.
-   - InContext Learning (ICL):
-      Retrieving context-relevant demonstrations enhances learning efficiency.
-      Addresses biases in manual example selection.
-   - Tool Fetching:
-      Embeddings improve tool recommendations for a user-friendly experience.
-
-2. **Impact of Embeddings on RAG Performance**:
-   - Encoder Selection:
-      Choose the right encoder for success.
-      Low-quality embeddings lead to poor retrieval.
-   - Selection Criteria:
-      Consider vector dimension, retrieval performance, and model size.
-      Custom evaluation on your dataset is essential.
-   - Private vs. Public Models:
-      Private embedding APIs offer convenience but have scaling limitations.
-      Verify rate limits and explore model improvements.
-   - Cost Considerations:
-      - Querying Cost: Ensure high availability based on model size and latency needs.
-      - Indexing Cost: Separate storage for flexibility.
-      - Storage Cost: Scales with dimension (e.g., OpenAI’s 1526 dimensions).
-      - Search Latency: Opt for low-dimensional embeddings.
-      - Language Support: Choose multilingual encoders.
-      - Privacy Concerns: Evaluate data privacy requirements.
-      - Granularity of Text: Segment large text for relevance and noise reduction.
-
-3. **Types of embeddings**:
+1. **Types of embeddings**:
    - Dense Embeddings:
       - Dense embeddings are continuous, real-valued vectors that capture overall semantic meaning.
       - Suitable for tasks like dense retrieval and semantic search.
@@ -121,9 +61,13 @@ Embeddings can represent a wide variety of objects and data types. Common exampl
       - Beneficial for specialized domains with rare terms (e.g., medical field).
       - Overcome limitations of Bag-of-Words (BOW) models.
 
+![image](https://miro.medium.com/v2/resize:fit:720/format:webp/1*SVdQ8bX8WmYwuT4AWdCUEw.png)
+
    - Multi-Vector Embeddings (ColBERT):
       - Late interaction models where query and document representations interact after encoding.
       - Efficient for large document collections due to pre-computed document representations.
+
+![image](https://miro.medium.com/v2/resize:fit:640/format:webp/1*4CR1-EQhkWmEd2qtlni1pA.png)
 
    - Long Context Embeddings:
       - Address challenges in embedding long documents.
@@ -193,6 +137,35 @@ A function is created to run various sweep parameters, testing different embeddi
 - Failure Analysis
 
 Instances with an attribution score of 0 (indicating retrieval failure) can be easily identified. For example, failures occurred when chunks mentioned income tax but did not reference the specific year in question.
+
+
+# **Practical embeddings associated with each of the platforms provided in [[Langchain]]**
+
+1. **[OpenAI](https://platform.openai.com/docs/models/embeddings)**:
+   - text-embedding-3-small
+   - text-embedding-3-large
+   - text-embedding-ada-002
+
+2. **[Cohere](https://dashboard.cohere.com/playground/classify)**:
+   - embed-english-light-v2.0
+   - embed-english-light-v3.0
+   - embed-english-v2.0
+   - embed-english-v3.0
+   - embed-multilingual-light-v3.0
+   - embed-multilingual-v2.0
+   - embed-multilingual-v3.0
+
+3. **[Anthropic](https://docs.anthropic.com/en/docs/embeddings)**:
+   - **Voyage AI**: While Anthropic itself doesn't provide embeddings, Voyage AI offers a wide variety of options. Their models consider factors like dataset size, architecture, inference performance, and customization.
+   - voyage-large-2
+   - voyage-code-2
+   - voyage-2
+   - voyage-lite-02-instruct
+
+4. **[Ollama](https://ollama.com/blog/embedding-models)**:
+   - mxbai-embed-large
+   - nomic-embed-text
+   - all-minilm
 
 # References
 
