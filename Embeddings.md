@@ -104,9 +104,9 @@ Embeddings can represent a wide variety of objects and data types. Common exampl
       - An attribution score of 0 indicates that necessary documents weren't retrieved.
       - The average score represents the ratio of utilized chunks at a run level.
 
-5. **Choosing the Right Embedding Model for RAG Systems**:
+3. **Choosing the Right Embedding Model for RAG Systems**:
 
-The process of selecting an optimal embedding model for a Retrieval-Augmented Generation (RAG) system can be enhanced by using chunk attribution to identify which model best fits a specific use case. Galileo’s GenAI Studio offers a practical demonstration using 10-K annual financial reports from Nvidia over the past four years.
+   The process of selecting an optimal embedding model for a Retrieval-Augmented Generation (RAG) system can be enhanced by using chunk attribution to identify which model best fits a specific use case. Galileo’s GenAI Studio offers a practical demonstration using 10-K annual financial reports from Nvidia over the past four years.
 
 - Data Preparation
    - Retrieval and Parsing: The 10-K reports are parsed using the PyPDF library, producing approximately 700 large text chunks.
@@ -129,17 +129,17 @@ The process of selecting an optimal embedding model for a Retrieval-Augmented Ge
 
 - Workflow for Model Evaluation
 
-A function is created to run various sweep parameters, testing different embedding models to identify the optimal one. Steps include:
-   1. Loading the embedding model.
-   2. Managing the vector index.
-   3. Vectorizing chunks and adding them to the index.
-   4. Loading the chain and defining tags.
-   5. Preparing Galileo callback with metrics and tags.
-   6. Running the chain with questions to generate answers.
+  A function is created to run various sweep parameters, testing different embedding models to identify the optimal one. Steps include:
+    1. Loading the embedding model.
+    2. Managing the vector index.
+    3. Vectorizing chunks and adding them to the index.
+    4. Loading the chain and defining tags.
+    5. Preparing Galileo callback with metrics and tags.
+    6. Running the chain with questions to generate answers.
 
 - Failure Analysis
 
-Instances with an attribution score of 0 (indicating retrieval failure) can be easily identified. For example, failures occurred when chunks mentioned income tax but did not reference the specific year in question.
+    Instances with an attribution score of 0 (indicating retrieval failure) can be easily identified. For example, failures occurred when    chunks mentioned income tax but did not reference the specific year in question.
 
 
 # **Practical embeddings associated with each of the platforms provided in [[Langchain]]**
