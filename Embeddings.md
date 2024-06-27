@@ -47,14 +47,10 @@ Embeddings can represent a wide variety of objects and data types. Common exampl
 7. **Code Embeddings**:
    - Code embeddings are essential for understanding and searching code. Models like OpenAI's text-similarity and code-search engines provide relevant code embeddings<sup>5</sup>.
 
-
-# **Choosing the right embedding model**
-   - all-minilm
-
 # **Choosing the right embedding model**
 When choosing an embedding model for our project there are a few things one must take into consideration:
 
-1. ** The information we are inputting**:
+1. **The information we are inputting**:
   - Depending on the type of information we our model will be receiving and/or will be trained with, we must choose the correct embedding. As we have discussed above, we can have from simple words, to entire documents, images and even relational data such as graphs;
   - It might be relevant to also provide some context to the information received. For example with BERT encoding the model is firstly trained on a generic language data model, and then trained a second time with context information, like medical-info, law-related-information and so on (https://www.featureform.com/post/the-definitive-guide-to-embeddings)
 
