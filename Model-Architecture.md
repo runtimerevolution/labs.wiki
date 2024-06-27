@@ -4,8 +4,10 @@ When selecting a model for working with Large Language Models (LLMs), there are 
 
   Transformer-based models, such as OpenAI's GPT (Generative Pre-trained Transformer) series, are among the most popular and powerful LLMs. They utilize self-attention mechanisms to process input data in parallel, allowing them to capture long-range dependencies and relationships in text effectively. Transformer-based models are suitable for a wide range of natural language processing tasks, including text generation, summarization, translation, and question answering. Consider factors such as model size, computational resources required for training and inference, and performance on specific tasks when choosing a transformer-based model.
 
-![image](https://github.com/runtimerevolution/labs/assets/112856862/32a1a6c5-b6a8-4285-a300-0b27c9106a03)
-![image](https://github.com/runtimerevolution/labs/assets/112856862/26a4360d-5312-4c8d-9f95-15e9556e561f)
+<p align="center">
+ <img src="https://github.com/runtimerevolution/labs/assets/112856862/32a1a6c5-b6a8-4285-a300-0b27c9106a03">
+<img src="https://github.com/runtimerevolution/labs/assets/112856862/26a4360d-5312-4c8d-9f95-15e9556e561f">
+</p>
 Image from https://jalammar.github.io/illustrated-transformer/
 
       Examples:
@@ -18,7 +20,10 @@ Image from https://jalammar.github.io/illustrated-transformer/
   
   RNN-based models, such as LSTM (Long Short-Term Memory) and GRU (Gated Recurrent Unit), are capable of capturing sequential dependencies in text data over time. They are particularly effective for tasks involving sequential data, such as language modeling and text generation. RNN-based models are suitable for tasks where the temporal order of data is important, such as sequence prediction, language modeling, and text generation. Consider factors such as model architecture, training stability, and performance on sequential tasks when selecting an RNN-based model.
 
-![image](https://github.com/runtimerevolution/labs/assets/112856862/80cb92fd-9688-425d-8ac1-49d7c900ad1a)
+<p align="center">
+ <img src="https://github.com/runtimerevolution/labs/assets/112856862/80cb92fd-9688-425d-8ac1-49d7c900ad1a">
+</p>
+
 Image from https://www.geeksforgeeks.org/introduction-to-recurrent-neural-network/
 
       Examples:
@@ -27,8 +32,10 @@ Image from https://www.geeksforgeeks.org/introduction-to-recurrent-neural-networ
        - GRU (Gated Recurrent Unit) models https://medium.com/@anishnama20/understanding-gated-recurrent-unit-gru-in-deep-learning-2e54923f3e2
        - Seq2Seq (Sequence-to-Sequence) models
          https://sh-tsang.medium.com/review-empirical-evaluation-of-gated-recurrent-neural-networks-on-sequence-modeling-gru-2adb86559257
-         
-![image](https://github.com/runtimerevolution/labs/assets/58180573/09191411-1aeb-432d-9e09-3350b19e0987)
+
+<p align="center">
+ <img src="https://github.com/runtimerevolution/labs/assets/58180573/09191411-1aeb-432d-9e09-3350b19e0987">
+</p>
 
 # 3. Transformer + CNN Hybrid Models
 
@@ -52,8 +59,11 @@ Image from https://www.geeksforgeeks.org/introduction-to-recurrent-neural-networ
 # 5. Sparse Attention Models
 
   Sparse attention models, such as Sparse Transformer and Linformer, use sparse attention mechanisms to reduce computational complexity while preserving performance. These models are designed to scale more efficiently to longer sequences and larger datasets. Sparse attention models are suitable for tasks involving long-range dependencies in text data, such as language modeling and text generation. Consider factors such as sparsity pattern, memory efficiency, and performance on large-scale tasks when selecting a sparse attention model.
-       
-![image](https://github.com/runtimerevolution/labs/assets/112856862/cf1ee584-5625-41ef-95ed-29c069b27e0c)
+
+<p align="center">
+ <img src="https://github.com/runtimerevolution/labs/assets/112856862/cf1ee584-5625-41ef-95ed-29c069b27e0c">
+</p>
+
 Image from https://mlfrontiers.substack.com/p/the-rise-of-sparse-mixtures-of-experts
 
       Examples:
