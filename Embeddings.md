@@ -6,6 +6,8 @@ Image from https://qdrant.tech/articles/what-are-embeddings/
 
 **1. Types of Embeddings**
 
+![image](https://github.com/runtimerevolution/labs/assets/112856862/80f74760-ddfb-4ea1-a13d-7a4ec967d20f)
+
    - **Word Embeddings**: These represent words in a continuous vector space. Word2Vec, GloVe, and FastText are popular word embedding techniques.
    - **Image Embeddings**: Images can be embedded into vectors, allowing us to compare and analyze them. Convolutional neural networks (CNNs) often generate image embeddings.
    - **Document Embeddings**: These capture the meaning of entire documents or paragraphs. Doc2Vec and BERT are examples of document embedding methods.
