@@ -4,8 +4,31 @@
  Traditional generative models like GPT are powerful in generating human-like text based on the patterns and data they were trained on. However, they have limitations, especially when dealing with specific, up-to-date, or rare information that wasn't included in their training data. On the other hand, information retrieval systems excel at fetching relevant documents or snippets from a large corpus of text, but they do not generate text or coherent responses on their own.
  **RAG** models leverage the retrieval component to fetch relevant information from a large corpus or knowledge base, and then use the generative component to integrate this information into coherent, contextually appropriate responses. This integration significantly enhances the accuracy and informativeness of the generated text, making RAG particularly useful for applications requiring up-to-date or highly specific information.
 
-![image](https://github.com/runtimerevolution/labs/assets/112856862/e1d60d76-c543-418f-a9d6-f2fbc156181c)
-Image from https://docs.llamaindex.ai/en/stable/getting_started/concepts/
+```mermaid
+stateDiagram-v2
+    [*] --> Data
+    state Data {
+    Embedding --> Index
+    }
+    Index --> Vector_Storage
+    state Data {
+    Document_Loading --> Splitting
+    }
+    Splitting --> Vector_Storage
+    Vector_Storage --> Retrieval
+    Retrieval --> QA_Model
+    QA_Model --> Docs_Output_plus_Prompt
+    Docs_Output_plus_Prompt --> LLM
+    Context[System] --> LLM
+    Chain --> LLM
+    Memory --> LLM
+    LLM --> Memory
+    LLM --> Chain
+    LLM --> Output_Parser
+    Output_Parser --> Output
+    Output --> [*]
+```
+
 
 **2. How RAG Differs from Standard LLMs**
  
