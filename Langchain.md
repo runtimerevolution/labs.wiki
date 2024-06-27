@@ -1,7 +1,7 @@
 **LangChain** provides a standard interface  for interacting with a wide range of Large Language Models (LLMs).
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/runtimerevolution/labs/assets/112856862/ba4e1152-123a-4a74-a3a9-9790e79d5ce6">
+  <img src="https://github.com/runtimerevolution/labs/assets/112856862/ba4e1152-123a-4a74-a3a9-9790e79d5ce6">
 </p>
 
   1. Offers a variety of classes and functions designed to simplify the process of creating and handling **prompts**.
