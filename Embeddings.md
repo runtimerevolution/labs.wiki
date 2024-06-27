@@ -4,7 +4,8 @@ For example, consider a sentence like "What is the main benefit of voting?" We c
 ![image](https://github.com/runtimerevolution/labs/assets/112856862/91097d1d-3e9d-4aac-b118-e443341760cc)
 Image from https://qdrant.tech/articles/what-are-embeddings/
 
-**1. Types of Embeddings**
+
+Embeddings can represent a wide variety of objects and data types. Common examples of things that can be embedded include:
 
 ![image](https://github.com/runtimerevolution/labs/assets/112856862/80f74760-ddfb-4ea1-a13d-7a4ec967d20f)
 
