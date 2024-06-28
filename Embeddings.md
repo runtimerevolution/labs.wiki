@@ -28,26 +28,54 @@ Embeddings can represent a wide variety of objects and data types. Common exampl
 
 # **Commonly used embeddings for natural language and coding**
 
-1. **Word2Vec**:
-   - Developed by Google, Word2Vec employs neural networks to generate word embeddings. It processes a large text corpus and outputs high-quality word vectors<sup>[9](#footnote9)</sup>.
-
-2. **GloVe (Global Vectors for Word Representation)**:
-   - GloVe is another popular word embedding technique. It captures global statistical information from the co-occurrence matrix of words in a corpus<sup>[7](#footnote7)</sup>.
-
-3. **FastText**:
-   - FastText extends Word2Vec by considering subword information (character n-grams). It's useful for handling out-of-vocabulary words and morphologically rich languages<sup>[5](#footnote5)</sup>.
-
-4. **Doc2Vec**:
-   - Doc2Vec creates document embeddings by extending Word2Vec to include paragraph vectors. It captures the meaning of entire documents or paragraphs<sup>[5](#footnote5)</sup>.
-
-5. **BERT (Bidirectional Encoder Representations from Transformers)**:
-   - BERT, a transformer-based model, produces contextualized word embeddings. It's pre-trained on a large corpus and fine-tuned for specific tasks<sup>[5](#footnote5)</sup>.
-
-6. **Graph Embeddings (Graph Neural Networks)**:
-   - For graph-structured data (e.g., social networks, knowledge graphs), graph embeddings capture relationships between nodes. Graph neural networks (GNNs) create these embeddings<sup>[5](#footnote5)</sup>.
-
-7. **Code Embeddings**:
-   - Code embeddings are essential for understanding and searching code. Models like OpenAI's text-similarity and code-search engines provide relevant code embeddings<sup>[5](#footnote5)</sup>.
+| Embedding                                      | Perk                                                         | Drawback                                            |
+| ---------------------------------------------- | ------------------------------------------------------------ | --------------------------------------------------- |
+| Cohere Embeddings                              | High-quality embeddings for various NLP tasks                | Fewer model options compared to OpenAI              |
+|                                                | Competitive pricing                                          | Community support still growing                     |
+|                                                | Fast and efficient API responses                             |                                                     |
+|                                                | Straightforward integration                                  |
+|                                                | Responsive support and growing community                     |
+| ----------------------                         | -----------------------                                      | ----------------------                              |
+| OpenAI Embeddings                              | State-of-the-art accuracy and versatility                    | Generally higher pricing                            |
+|                                                | Comprehensive documentation and strong community support     | Can experience slower performance during peak times |
+|                                                | Wide range of models, allowing fine-tuned customizations     |
+|                                                | Frequent updates and continuous improvements                 |
+|                                                | Highly scalable for various application sizes                |
+| ----------------------                         | -----------------------                                      | ----------------------                              |
+| Google Universal Sentence Encoder              | Easy to use with strong performance on semantic similarity   | Limited customization options                       |
+|                                                | Pre-trained on a large, diverse dataset                      | May not be as cutting-edge as newer models          |
+|                                                | Free to use                                                  |
+|                                                | Good integration with TensorFlow and other Google tools      |
+| ----------------------                         | -----------------------                                      | ----------------------                              |
+| GloVe (Global Vectors for Word Representation) | Efficient and effective for many NLP tasks                   | Static embeddings, do not handle polysemy           |
+|                                                | Pre-trained on large corpora, widely used in research        | Not as accurate as contextual embeddings            |
+|                                                | Easy to integrate with various ML frameworks                 | No longer state-of-the-art                          |
+|                                                | Free to use                                                  |
+| ----------------------                         | -----------------------                                      | ----------------------                              |
+| FastText Embeddings                            | Handles out-of-vocabulary words by using subword information | Static embeddings, do not handle polysemy           |
+|                                                | Pre-trained models available for many languages              | Not as accurate as contextual embeddings            |
+|                                                | Good balance of efficiency and performance                   |
+|                                                | Free to use                                                  |
+| ----------------------                         | -----------------------                                      | ----------------------                              |
+| BERT                                           | Contextual embeddings that handle polysemy effectively       | Computationally intensive and slower inference      |
+|                                                | State-of-the-art performance for many NLP tasks              | Larger models require significant resources         |
+|                                                | Pre-trained models available for various tasks               | May require fine-tuning for specific tasks          |
+|                                                | Strong support and community                                 |
+|                                                | Highly versatile and adaptable                               |
+| ----------------------                         | -----------------------                                      | ----------------------                              |
+| Doc2Vec                                        | Captures semantic meaning of entire documents                | Requires substantial training data                  |
+|                                                | Good for document-level tasks                                | Slower training compared to word embeddings         |
+|                                                | Handles variable length text                                 | Not as widely supported as other embeddings         |
+|                                                | Free to use                                                  |
+| ----------------------                         | -----------------------                                      | ----------------------                              |
+| Code Embeddings                                | Specialized for source code representation                   | Limited to programming-related tasks                |
+|                                                | Useful for code search and understanding                     | Can be complex to train and fine-tune               |
+|                                                | Captures syntactic and semantic code features                | Not as mature as text embeddings                    |
+| ----------------------                         | -----------------------                                      | ----------------------                              |
+| Graph Embeddings                               | Captures relationships and structures in graph data          | Requires knowledge of graph theory                  |
+|                                                | Effective for network analysis and link prediction           | Computationally intensive                           |
+|                                                | Useful for recommendation systems and social networks        | Complexity in model selection and training          |
+|                                                | Free to use                                                  |
 
 # **Choosing the right embedding model**
 When choosing an embedding model for our project there are a few things one must take into consideration:
