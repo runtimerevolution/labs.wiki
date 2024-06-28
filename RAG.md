@@ -1,7 +1,7 @@
 # Overview of RAG and Its Significance
 
- Retrieval-Augmented Generation (RAG) is an innovative approach in [[NLP|natural language processing (NLP)]] that combines the strengths of information retrieval systems and generative language models. This hybrid model enhances the quality and relevance of generated content by incorporating relevant external information, rather than relying solely on pre-trained knowledge within the model.
- Traditional generative models like GPT are powerful in generating human-like text based on the patterns and data they were trained on. However, they have limitations, especially when dealing with specific, up-to-date, or rare information that wasn't included in their training data. On the other hand, information retrieval systems excel at fetching relevant documents or snippets from a large corpus of text, but they do not generate text or coherent responses on their own.
+ Retrieval-Augmented Generation (RAG) is an innovative approach in [[natural language processing (NLP)|NLP]] that combines the strengths of information retrieval systems and generative language models. This hybrid model enhances the quality and relevance of generated content by incorporating relevant external information, rather than relying solely on pre-trained knowledge within the model.
+ Traditional generative models like [[GPT]] are powerful in generating human-like text based on the patterns and data they were trained on. However, they have limitations, especially when dealing with specific, up-to-date, or rare information that wasn't included in their training data. On the other hand, information retrieval systems excel at fetching relevant documents or snippets from a large corpus of text, but they do not generate text or coherent responses on their own.
  **RAG** models leverage the retrieval component to fetch relevant information from a large corpus or knowledge base, and then use the generative component to integrate this information into coherent, contextually appropriate responses. This integration significantly enhances the accuracy and informativeness of the generated text, making RAG particularly useful for applications requiring up-to-date or highly specific information.
 
 ```mermaid
@@ -32,7 +32,7 @@ stateDiagram-v2
 
 **2. How RAG Differs from Standard LLMs**
  
- Standard LLMs (Large Language Models) generate text based solely on their training data and the prompts they receive. They do not have access to external databases or real-time information, which can lead to inaccuracies or outdated content. For instance, a standard LLM trained up until 2021 won't be able to provide information on events or developments that occurred after that time.
+ Standard [[LLMs (Large Language Models)|LLM]] generate text based solely on their training data and the prompts they receive. They do not have access to external databases or real-time information, which can lead to inaccuracies or outdated content. For instance, a standard [[LLM]] trained up until 2021 won't be able to provide information on events or developments that occurred after that time.
  In contrast, a RAG system dynamically incorporates relevant external information at the time of query. This means it can provide more accurate and current responses by pulling in real-time data or the latest information from a designated corpus. This retrieval step ensures that the generative process is informed by the most relevant and recent information available, thereby improving the quality and reliability of the output.
 
 # Benefits of Combining Retrieval with Generation
@@ -51,19 +51,19 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
   4. Querying
      A ****retriever**** defines how to efficiently retrieve relevant context from an index when given a query.
 
-       **Semantic Similarity Search:** take the documents that are most similar to the query in the embedding space; you may miss out on diverse information.
+       **[[Semantic Similarity Search]]:** take the documents that are most similar to the query in the embedding space; you may miss out on diverse information.
 
-       **Maximum Marginal Relevance (MMR):** we send a query in, and then we initially get back a set of responses, with 'fetch_k' being a param that we can control in order to determine how many responses we get. This is based solely on semantic similarity. From there, we then work with that smaller set of docs and optimize for not only the most relevant ones, based on semantic similarity, but also ones that are diverse. And from that set of docs, we choose a final 'k' to return to the user. 
+       **[[Maximum Marginal Relevance (MMR)|MMR]]:** we send a query in, and then we initially get back a set of responses, with 'fetch_k' being a param that we can control in order to determine how many responses we get. This is based solely on semantic similarity. From there, we then work with that smaller set of docs and optimize for not only the most relevant ones, based on semantic similarity, but also ones that are diverse. And from that set of docs, we choose a final 'k' to return to the user. 
 
        **SelfQuery:** useful when you get questions that aren't solely about the content that you want to look up semantically, but also include some mention of some metadata that you want to do a filter on. we use the LLM itself to split that original question into two separate things, a filter and a search term. (Most vector stores support a metadata filter)
 
-       **Compression:** can be useful to really pull out only the most relevant bits of the retrieved passages. For example, when asking a question, you get back the whole document that was stored, even if only the first one or two sentences are the relevant parts. With compression, you can then run all those documents through a LLM and extract the most relevant segments and then pass only the most relevant segments into a final LLM call. This cames at the cost of making more calls to the LLM, but it's also really good for focusing the final answer on only the most important things.
+       **Compression:** can be useful to really pull out only the most relevant bits of the retrieved passages. For example, when asking a question, you get back the whole document that was stored, even if only the first one or two sentences are the relevant parts. With compression, you can then run all those documents through a LLM and extract the most relevant segments and then pass only the most relevant segments into a final LLM call. This comes at the cost of making more calls to the [[LLM]], but it's also really good for focusing the final answer on only the most important things.
   5. Evaluation
 
 # Methods for Q&A over Documents
 
 1. **Stuff method**
-- All of the retrieved documents are passed to the LLM at the same time.
+- All of the retrieved documents are passed to the [[LLM]] at the same time.
 
 <div align="center">
 
@@ -73,17 +73,17 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 
 </div>
 
-2. **Map reduce**
+2. **[[Map reduce|Map Reduce Method]]**
 - Each of the retrieved documents is passed to the LLM, then all the results are stuffed and passed to the final LLM.
    - This method is slower than the stuff method.
    - Because each retrieved document has little information and context, the end result may be worse than the stuff method.
 
-3. **Refine**
+3. **[[Refine|Refine Method]]**
 - In this method, the first retrieved document is passed to the LLM. Then the result is joined together with the second document and passed again, and so on, until we have the result of the final document.
 - In other words, this method generates a response to the first retrieved document and then improves that answer iteratively based on the subsequent documents.
    - This method generally produces a better result than the map reduce method, since it keeps adding new information to the response.
 
-4. **Map rerank**
+4. **[[Map rerank|Map Rerank Method]]**
 - With map rerank, all the retrieved documents are passed to the LLM, but in this case we ask the LLM to rank the passed documents according to their relevance compared to the question asked. Only the most relevant documents will be passed to the final LLM.
    - This method may produce good results because it gets rid of noise introduced by irrelevant retrieved documents and produces an answer based only on relevant content.
 
@@ -93,7 +93,7 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 1. **Clean Your Data**
 - Ensure data clarity and consistency for enhanced retrieval accuracy.
 - Combine documents logically and remove conflicting or redundant information.
-- Use LLM to create summaries for easier retrieval.
+- Use [[LLM]] to create summaries for easier retrieval.
 
 2. **Index Types**
 - Use keyword-based search alongside embedding-based retrieval.
@@ -108,14 +108,14 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 - Increase the number of top retrieved chunks to enhance comprehensiveness.
 
 5. **Base Prompt**
-- Customize base prompts to guide LLM behavior.
+- Customize base prompts to guide [[LLM]] behavior.
 - Experiment with different prompt formats for specific query types.
 
 6. **Metadata Filtering**
 - Add metadata to context chunks to aid in filtering and prioritizing results.
 - Utilize metadata like date for relevance sorting.
 - Extract critical metadata fields (e.g., tags, author ID) using an LLM.
-- Consider few-shot learning for optimizing the extraction of multiple metadata types.
+- Consider few-shot learning for optimising the extraction of multiple metadata types.
 
 7. **Query Routing**
 - Employ multiple indexes and route queries accordingly.
@@ -127,7 +127,7 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 - Use multi-step query transformations for effective processing of complex questions.
 
 9. **Query Expansion**
-- Utilize an LLM to generate multiple queries from the initial query for different perspectives.
+- Utilize an [[LLM]] to generate multiple queries from the initial query for different perspectives.
 - Employ zero-shot prompt engineering for query expansion.
 ![image info](images/generate_multiple_queries.png)
 
