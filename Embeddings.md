@@ -27,25 +27,25 @@ Embeddings can represent a wide variety of objects and data types. Common exampl
 # **Commonly used embeddings for natural language and coding**
 
 1. **Word2Vec**:
-   - Developed by Google, Word2Vec employs neural networks to generate word embeddings. It processes a large text corpus and outputs high-quality word vectors<sup>9</sup>.
+   - Developed by Google, Word2Vec employs neural networks to generate word embeddings. It processes a large text corpus and outputs high-quality word vectors<sup>[9](#footnote9)</sup>.
 
 2. **GloVe (Global Vectors for Word Representation)**:
-   - GloVe is another popular word embedding technique. It captures global statistical information from the co-occurrence matrix of words in a corpus<sup>7</sup>.
+   - GloVe is another popular word embedding technique. It captures global statistical information from the co-occurrence matrix of words in a corpus<sup>[7](#footnote7)</sup>.
 
 3. **FastText**:
-   - FastText extends Word2Vec by considering subword information (character n-grams). It's useful for handling out-of-vocabulary words and morphologically rich languages<sup>5</sup>.
+   - FastText extends Word2Vec by considering subword information (character n-grams). It's useful for handling out-of-vocabulary words and morphologically rich languages<sup>[5](#footnote5)</sup>.
 
 4. **Doc2Vec**:
-   - Doc2Vec creates document embeddings by extending Word2Vec to include paragraph vectors. It captures the meaning of entire documents or paragraphs<sup>5</sup>.
+   - Doc2Vec creates document embeddings by extending Word2Vec to include paragraph vectors. It captures the meaning of entire documents or paragraphs<sup>[5](#footnote5)</sup>.
 
 5. **BERT (Bidirectional Encoder Representations from Transformers)**:
-   - BERT, a transformer-based model, produces contextualized word embeddings. It's pre-trained on a large corpus and fine-tuned for specific tasks<sup>5</sup>.
+   - BERT, a transformer-based model, produces contextualized word embeddings. It's pre-trained on a large corpus and fine-tuned for specific tasks<sup>[5](#footnote5)</sup>.
 
 6. **Graph Embeddings (Graph Neural Networks)**:
-   - For graph-structured data (e.g., social networks, knowledge graphs), graph embeddings capture relationships between nodes. Graph neural networks (GNNs) create these embeddings<sup>5</sup>.
+   - For graph-structured data (e.g., social networks, knowledge graphs), graph embeddings capture relationships between nodes. Graph neural networks (GNNs) create these embeddings<sup>[5](#footnote5)</sup>.
 
 7. **Code Embeddings**:
-   - Code embeddings are essential for understanding and searching code. Models like OpenAI's text-similarity and code-search engines provide relevant code embeddings<sup>5</sup>.
+   - Code embeddings are essential for understanding and searching code. Models like OpenAI's text-similarity and code-search engines provide relevant code embeddings<sup>[5](#footnote5)</sup>.
 
 # **Choosing the right embedding model**
 When choosing an embedding model for our project there are a few things one must take into consideration:
@@ -177,26 +177,24 @@ When choosing an embedding model for our project there are a few things one must
 
 # References
 
-[^1]: This is the footnote.
+<a name="footnote1">1</a>: Getting Started With Embeddings - Hugging Face. https://huggingface.co/blog/getting-started-with-embeddings.
 
-(1) Getting Started With Embeddings - Hugging Face. https://huggingface.co/blog/getting-started-with-embeddings.
+<a name="footnote2">2</a>: What are embeddings in machine learning? | Cloudflare. https://www.cloudflare.com/learning/ai/what-are-embeddings/.
 
-(2) What are embeddings in machine learning? | Cloudflare. https://www.cloudflare.com/learning/ai/what-are-embeddings/.
+<a name="footnote3">3</a>: Embeddings in Machine Learning: Types, Models & Best Practices. https://swimm.io/learn/large-language-models/embeddings-in-machine-learning-types-models-and-best-practices.
 
-(3) Embeddings in Machine Learning: Types, Models & Best Practices. https://swimm.io/learn/large-language-models/embeddings-in-machine-learning-types-models-and-best-practices.
+<a name="footnote4">4</a>: The Full Guide to Embeddings in Machine Learning | Encord. https://encord.com/blog/embeddings-machine-learning/.
 
-(4) The Full Guide to Embeddings in Machine Learning | Encord. https://encord.com/blog/embeddings-machine-learning/.
+<a name="footnote5">5</a>: Understanding Word Embeddings: The Building Blocks of NLP and GPTs. https://www.freecodecamp.org/news/understanding-word-embeddings-the-building-blocks-of-nlp-and-gpts/.
 
-(5) Understanding Word Embeddings: The Building Blocks of NLP and GPTs. https://www.freecodecamp.org/news/understanding-word-embeddings-the-building-blocks-of-nlp-and-gpts/.
+<a name="footnote6">6</a>: Word Embedding Methods in Natural Language Processing: a Review. https://doaj.org/article/918fe89bfb7a472fa1ac48c6a8c5d212.
 
-(6) Word Embedding Methods in Natural Language Processing: a Review. https://doaj.org/article/918fe89bfb7a472fa1ac48c6a8c5d212.
+<a name="footnote7">7</a>: Introducing text and code embeddings | OpenAI. https://openai.com/blog/introducing-text-and-code-embeddings/.
 
-(7) Introducing text and code embeddings | OpenAI. https://openai.com/blog/introducing-text-and-code-embeddings/.
+<a name="footnote8">8</a>: Understanding Encoders and Embeddings in Large Language Models ... - Medium. https://medium.com/@sharifghafforov00/understanding-encoders-and-embeddings-in-large-language-models-llms-1e81101b2f87.
 
-(8) Understanding Encoders and Embeddings in Large Language Models ... - Medium. https://medium.com/@sharifghafforov00/understanding-encoders-and-embeddings-in-large-language-models-llms-1e81101b2f87.
+<a name="footnote9">9</a>: Neural Network Embeddings Explained - Towards Data Science. https://towardsdatascience.com/neural-network-embeddings-explained-4d028e6f0526.
 
-(9) Neural Network Embeddings Explained - Towards Data Science. https://towardsdatascience.com/neural-network-embeddings-explained-4d028e6f0526.
+<a name="footnote10">10</a>: https://openai.com/_next/static/chunks/1420.023ea14fc18e2250.js%29.
 
-(10) https://openai.com/_next/static/chunks/1420.023ea14fc18e2250.js%29.
-
-(11) [Mastering RAG: How to Select an Embedding Model] (https://www.rungalileo.io/blog/mastering-rag-how-to-select-an-embedding-model)
+<a name="footnote11">11</a>: Mastering RAG: How to Select an Embedding Model (https://www.rungalileo.io/blog/mastering-rag-how-to-select-an-embedding-model)
