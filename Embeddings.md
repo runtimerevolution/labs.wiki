@@ -143,26 +143,26 @@ When choosing an embedding model for our project there are a few things one must
 
    The process of selecting an optimal embedding model for a Retrieval-Augmented Generation (RAG) system can be enhanced by using chunk attribution to identify which model best fits a specific use case. Galileo’s GenAI Studio offers a practical demonstration using 10-K annual financial reports from Nvidia over the past four years.
 
-- Data Preparation
-   - Retrieval and Parsing: The 10-K reports are parsed using the PyPDF library, producing approximately 700 large text chunks.
-   - Question Generation: GPT-turbo with a zero-shot instruction prompt generates a question for each chunk. A subset of 100 chunks is randomly selected to ensure questions cover all reports.
+   - Data Preparation
+      - Retrieval and Parsing: The 10-K reports are parsed using the PyPDF library, producing approximately 700 large text chunks.
+      - Question Generation: GPT-turbo with a zero-shot instruction prompt generates a question for each chunk. A subset of 100 chunks is randomly selected to ensure questions cover all reports.
 
-- Evaluation Metrics
-   - RAG Metrics:
-      - Chunk Attribution: Boolean metric indicating whether a chunk contributed to the response.
-      - Chunk Utilization: Measures the extent of chunk text used in responses.
-      - Completeness: Assesses how much of the provided context was used in generating a response.
-      - Context Adherence: Evaluates if the LLM’s output aligns with the given context.
+   - Evaluation Metrics
+      - RAG Metrics:
+         - Chunk Attribution: Boolean metric indicating whether a chunk contributed to the response.
+         - Chunk Utilization: Measures the extent of chunk text used in responses.
+         - Completeness: Assesses how much of the provided context was used in generating a response.
+         - Context Adherence: Evaluates if the LLM’s output aligns with the given context.
 
-- Safety Metrics:
-   - Private Identifiable Information (PII): Flags instances of PII such as credit card numbers and email addresses.
-   - Toxicity: Binary classification to detect hateful or toxic information.
-   - Tone: Classifies response tone into nine emotional categories.
+   - Safety Metrics:
+      - Private Identifiable Information (PII): Flags instances of PII such as credit card numbers and email addresses.
+      - Toxicity: Binary classification to detect hateful or toxic information.
+      - Tone: Classifies response tone into nine emotional categories.
 
-- System Metrics:
-   - Latency: Measures the response time of LLM calls.
+   - System Metrics:
+      - Latency: Measures the response time of LLM calls.
 
-- Workflow for Model Evaluation
+   - Workflow for Model Evaluation
 
   A function is created to run various sweep parameters, testing different embedding models to identify the optimal one. Steps include:
     1. Loading the embedding model.
@@ -172,7 +172,7 @@ When choosing an embedding model for our project there are a few things one must
     5. Preparing Galileo callback with metrics and tags.
     6. Running the chain with questions to generate answers.
 
-- Failure Analysis
+   - Failure Analysis
 
     Instances with an attribution score of 0 (indicating retrieval failure) can be easily identified. For example, failures occurred when    chunks mentioned income tax but did not reference the specific year in question.
 
