@@ -65,7 +65,13 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 1. **Stuff method**
 - All of the retrieved documents are passed to the LLM at the same time.
 
-![image info](https://raw.githubusercontent.com/runtimerevolution/labs/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/QA_models.png)
+<div align="center">
+
+| ![image](https://raw.githubusercontent.com/runtimerevolution/labs/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/QA_models.png) | 
+|:--:|
+| Methods for Q&A over Documents<sup>[29](#footnote29)</sup>|
+
+</div>
 
 2. **Map reduce**
 - Each of the retrieved documents is passed to the LLM, then all the results are stuffed and passed to the final LLM.
@@ -144,19 +150,43 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 
 **Naive approach**
 
-![image](https://raw.githubusercontent.com/runtimerevolution/labs/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/rag_naive.png)
+<div align="center">
+
+| ![image](https://raw.githubusercontent.com/runtimerevolution/labs/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/rag_naive.png) | 
+|:--:|
+| Naive approach <sup>[30](#footnote30)</sup>|
+
+</div>
 
 **Agent approach**
 
-![image](https://raw.githubusercontent.com/runtimerevolution/labs/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/rag_agent_retrieval.png)
+<div align="center">
+
+| ![image](https://raw.githubusercontent.com/runtimerevolution/labs/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/rag_agent_retrieval.png) | 
+|:--:|
+| Agent approach <sup>[30](#footnote30)</sup>|
+
+</div>
 
 **Guardrails approach**
 
-![image info](https://raw.githubusercontent.com/runtimerevolution/labs/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/rag_guardrails.png)
+<div align="center">
+
+| ![image info](https://raw.githubusercontent.com/runtimerevolution/labs/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/rag_guardrails.png) | 
+|:--:|
+| Guardrails approach <sup>[30](#footnote30)</sup>|
+
+</div>
 
 **Knowledge graph approach**
 
-![image info](https://github.com/runtimerevolution/labs/blob/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/rag_knowledge_graph.png)
+<div align="center">
+
+| ![image info](https://github.com/runtimerevolution/labs/blob/a6678ea295c22bca210e02c9eabe59d1a8eb5af2/Docs/images/rag_knowledge_graph.png) | 
+|:--:|
+| Guardrails approach <sup>[30](#footnote30)</sup>|
+
+</div>
 
 
 # Graph databases in a Retrieval Augmented Generation (RAG)
@@ -328,3 +358,7 @@ Understanding these factors will help IT leaders and CIOs make informed decision
 <a name="footnote27">27</a>: Vector Database vs. Knowledge Graph: Making the Right Choice When Implementing RAG https://www.cio.com/article/1308631/vector-database-vs-knowledge-graph-making-the-right-choice-when-implementing-rag.html
 
 <a name="footnote28">28</a>: RAG: Vector Databases vs Knowledge Graphs? https://medium.com/@ahmedbehairy/rag-vector-databases-vs-knowledge-graphs-f22697b1a940
+
+<a name="footnote29">29</a>: Question Answering https://learn.deeplearning.ai/courses/langchain-chat-with-your-data/lesson/6/question-answering
+
+<a name="footnote30">30</a>: Overview of RAG Approaches with Vector Databases https://www.youtube.com/watch?v=twM_9CM_3RY
