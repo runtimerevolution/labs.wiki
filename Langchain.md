@@ -2,7 +2,7 @@
 
 <div align="center">
 
-| ![space-1.jpg](https://github.com/runtimerevolution/labs/assets/112856862/ba4e1152-123a-4a74-a3a9-9790e79d5ce6) | 
+| ![image.jpg](https://github.com/runtimerevolution/labs/assets/112856862/ba4e1152-123a-4a74-a3a9-9790e79d5ce6) | 
 |:-:| 
 | Langchain modules<sup>[1](#footnote1)</sup>|
 
