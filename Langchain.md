@@ -1,8 +1,12 @@
 **LangChain** provides a standard interface  for interacting with a wide range of Large Language Models (LLMs).
 
-<p align="center">
-  <img src="https://github.com/runtimerevolution/labs/assets/112856862/ba4e1152-123a-4a74-a3a9-9790e79d5ce6">
-</p>
+<div align="center">
+
+| ![space-1.jpg](https://github.com/runtimerevolution/labs/assets/112856862/ba4e1152-123a-4a74-a3a9-9790e79d5ce6) | 
+|:-:| 
+| Langchain modules<sup>[1](#footnote1)</sup>|
+
+</div>
 
   1. Offers a variety of classes and functions designed to simplify the process of creating and handling **prompts**.
   2. Incorporates **memory modules** that enable the management and alteration of past chat conversations.
@@ -87,6 +91,8 @@ These output parsers in LangChain enhance the versatility and usability of langu
 
 # References
 
-(1) Memory in LangChain: A Deep Dive into Persistent Context https://www.comet.com/site/blog/memory-in-langchain-a-deep-dive-into-persistent-context/
+<a name="footnote1">1</a>: Build a chatbot to query your documentation using Langchain and Azure OpenAI https://techcommunity.microsoft.com/t5/startups-at-microsoft/build-a-chatbot-to-query-your-documentation-using-langchain-and/ba-p/3833134
 
-(2) Mastering Output Parsing in LangChain https://www.comet.com/site/blog/mastering-output-parsing-in-langchain/
+<a name="footnote2">2</a>: Memory in LangChain: A Deep Dive into Persistent Context https://www.comet.com/site/blog/memory-in-langchain-a-deep-dive-into-persistent-context/
+
+<a name="footnote3">3</a>: Mastering Output Parsing in LangChain https://www.comet.com/site/blog/mastering-output-parsing-in-langchain/
