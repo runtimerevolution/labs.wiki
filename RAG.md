@@ -142,8 +142,8 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 - Create hypothetical answers to user queries and transform them with the query into embeddings for retrieval.
 - Focus on origins rather than relationships to improve retrieval accuracy.
 
-12. **Use LLM Dev Tools**
-- Leverage debugging tools in frameworks like LlamaIndex and LangChain.
+12. **Use [[LLM]] Dev Tools**
+- Leverage debugging tools in frameworks like [[LlamaIndex]] and [[LangChain]].
 - Explore external tools for deeper insights into RAG system workings.
 
 # RAG approaches
@@ -191,14 +191,14 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 
 # Graph databases in a Retrieval Augmented Generation (RAG)
 
-1. **Advantages of Graph Databases in RAG**:
-   - **Context-Rich Data Storage**: Graph databases store information in nodes and edges, capturing relationships and links between data points. This additional context is valuable for RAG.
-   - **Navigating Hierarchies**: Graph databases excel at representing hierarchical structures, making them suitable for scenarios where deep hierarchies need to be navigated.
-   - **Hidden Connections**: Graph databases reveal hidden connections between items, which can enhance the quality of generated responses.
-   - **Discovering Relationships**: Graph databases facilitate the discovery of relationships between items, aiding in generating relevant content.
+1. **Advantages of [[Graph Databases|Graph Database]] in RAG**:
+   - **Context-Rich Data Storage**: [[Graph databases|Graph Database]] store information in nodes and edges, capturing relationships and links between data points. This additional context is valuable for RAG.
+   - **Navigating Hierarchies**: [[Graph databases|Graph Database]] excel at representing hierarchical structures, making them suitable for scenarios where deep hierarchies need to be navigated.
+   - **Hidden Connections**: [[Graph Database|Graph Database]] reveal hidden connections between items, which can enhance the quality of generated responses.
+   - **Discovering Relationships**: [[Graph Databases|Graph Database]] facilitate the discovery of relationships between items, aiding in generating relevant content.
 
 2. **Use Cases for RAG with Graph Databases**:
-   - **Recommendation Chatbot**:
+   - **Recommendation [[Chatbot]]**:
      - Graph databases can power recommendation systems by modeling user-item interactions and capturing preferences.
      - The chatbot can provide personalized recommendations based on user queries.
      - Example: Suggesting relevant products to users based on their preferences<sup>[15](#footnote15)</sup>.
@@ -215,10 +215,10 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
 
 1. **Knowledge Expansion**:
    - **Scenario**: When you want to augment a large language model (LLM) with external data to improve contextuality and accuracy.
-   - **Why?**: Vector databases allow efficient access to vast information, expanding the LLM's knowledge base<sup>[19](#footnote19),[22](#footnote22)</sup>.
+   - **Why?**: [[Vector databases|Vector Database]] allow efficient access to vast information, expanding the LLM's knowledge base<sup>[19](#footnote19),[22](#footnote22)</sup>.
 
 2. **Customer Support Chatbots**:
-   - **Scenario**: Building chatbots that respond to customer queries.
+   - **Scenario**: Building [[chatbots|Chatbot]] that respond to customer queries.
    - **Why?**: Vector search retrieves relevant passages from a knowledge base, enhancing chatbot responses<sup>[23](#footnote23)</sup>.
 
 3. **Research Literature Review**:
@@ -240,11 +240,11 @@ In the evolving landscape of large language models (LLMs) and retrieval-augmente
 **Vector Databases: Unleashing the Power of Embeddings**
 
 **Characteristics and Strengths:**
-- **Unstructured Data Handling:** Vector databases are designed to manage large volumes of unstructured data, such as text, images, and audio, by storing them as high-dimensional vector embeddings. These embeddings capture the semantic relationships between data points.
+- **Unstructured Data Handling:** [[Vector databases|Vector Database]] are designed to manage large volumes of unstructured data, such as text, images, and audio, by storing them as high-dimensional vector embeddings. These embeddings capture the semantic relationships between data points.
 - **Efficient Similarity Search:** They excel in scenarios where similarity search is a primary concern. Optimised indexing structures enable swift identification of vectors with similar semantic meanings, facilitating faster and more accurate responses.
 - **Scalability:** Vector databases are highly scalable, making them suitable for handling the massive datasets often associated with LLMs. Horizontal scaling allows seamless expansion to meet growing data requirements.
 - **Versatility:** Capable of handling diverse data types, vector databases provide a unified approach to data representation and retrieval, making them versatile in various applications.
-- **Cost and Speed:** Generally, vector databases offer lower costs and faster retrieval times compared to knowledge graphs, making them efficient for large-scale operations.
+- **Cost and Speed:** Generally, [[vector databases|Vector Database]] offer lower costs and faster retrieval times compared to knowledge graphs, making them efficient for large-scale operations.
 
 **Use Cases:**
 - **Customer Service Applications:** Ideal for RAG systems designed to assist customer service representatives by dynamically fetching relevant answers from a structured knowledge base. This reduces wait times and ensures consistent information delivery.
@@ -256,7 +256,7 @@ In the evolving landscape of large language models (LLMs) and retrieval-augmente
 **Characteristics and Strengths:**
 - **Structured Data and Relationships:** Knowledge graphs represent data as networks of nodes (entities) and edges (relationships), making them excellent for managing and exploiting complex relationships between structured data entities.
 - **Relationship Exploration:** They excel at traversing and understanding intricate relationships within data, which enhances contextual understanding by navigating semantic connections between words and phrases.
-- **Flexible Schema:** Adaptable to evolving data structures and relationships, knowledge graphs are suitable for dynamic language modeling tasks.
+- **Flexible Schema:** Adaptable to evolving data structures and relationships, knowledge graphs are suitable for dynamic language modelling tasks.
 - **Query Expressiveness:** Offer expressive query languages (e.g., Cypher for Neo4j) that allow sophisticated queries to uncover nuanced relationships within the data, contributing to improved language model performance.
 - **Explainability and Traceability:** Provide transparent reasoning paths, making it easier to understand how conclusions are reached, which is crucial for applications requiring high explainability.
 - **Data Integrity and Consistency:** Maintain high data integrity and consistency, ensuring reliable data representation.
