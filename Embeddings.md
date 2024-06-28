@@ -35,7 +35,8 @@ Embeddings can represent a wide variety of objects and data types. Common exampl
 |                                                | Fast and efficient API responses                             |                                                     |
 |                                                | Straightforward integration                                  |
 |                                                | Responsive support and growing community                     |
-| ---                         | -----------------------                                      | ----------------------                              |
+| -----------------------
+                         | -----------------------                                      | ----------------------                              |
 | OpenAI Embeddings                              | State-of-the-art accuracy and versatility                    | Generally higher pricing                            |
 |                                                | Comprehensive documentation and strong community support     | Can experience slower performance during peak times |
 |                                                | Wide range of models, allowing fine-tuned customizations     |
