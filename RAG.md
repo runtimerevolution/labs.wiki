@@ -171,37 +171,37 @@ In summary, RAG represents a significant advancement in NLP by marrying the stre
    - **Recommendation Chatbot**:
      - Graph databases can power recommendation systems by modeling user-item interactions and capturing preferences.
      - The chatbot can provide personalized recommendations based on user queries.
-     - Example: Suggesting relevant products to users based on their preferences<sup>15</sup>.
+     - Example: Suggesting relevant products to users based on their preferences<sup>[15](#footnote15)</sup>.
    - **AI-Augmented CRM (Customer Relationship Management)**:
      - Graph databases allow modeling complex customer relationships.
      - The chatbot can assist sales or support teams by providing context-aware responses about customer interactions.
-     - Example: Understanding the history of interactions with a specific customer<sup>15</sup>.
+     - Example: Understanding the history of interactions with a specific customer<sup>[15](#footnote15)</sup>.
    - **Behavior Analysis with Natural Language**:
      - Graph databases enable analyzing correlations between data points.
      - The chatbot can analyze customer behavior patterns using natural language queries.
-     - Example: Identifying trends or anomalies in customer behavior based on textual descriptions<sup>15</sup>.
+     - Example: Identifying trends or anomalies in customer behavior based on textual descriptions<sup>[15](#footnote15)</sup>.
 
 # Vector databases in a Retrieval Augmented Generation (RAG)
 
 1. **Knowledge Expansion**:
    - **Scenario**: When you want to augment a large language model (LLM) with external data to improve contextuality and accuracy.
-   - **Why?**: Vector databases allow efficient access to vast information, expanding the LLM's knowledge base<sup>19,22</sup>.
+   - **Why?**: Vector databases allow efficient access to vast information, expanding the LLM's knowledge base<sup>[19](#footnote19),[22](#footnote22)</sup>.
 
 2. **Customer Support Chatbots**:
    - **Scenario**: Building chatbots that respond to customer queries.
-   - **Why?**: Vector search retrieves relevant passages from a knowledge base, enhancing chatbot responses<sup>23</sup>.
+   - **Why?**: Vector search retrieves relevant passages from a knowledge base, enhancing chatbot responses<sup>[23](#footnote23)</sup>.
 
 3. **Research Literature Review**:
    - **Scenario**: Analyzing research papers to summarize developments in a field.
-   - **Why?**: RAG can extract key themes from a literature database using vector search<sup>23</sup>.
+   - **Why?**: RAG can extract key themes from a literature database using vector search<sup>[23](#footnote23)</sup>.
 
 4. **Text Summarization and Classification**:
    - **Scenario**: When summarizing or classifying text data.
-   - **Why?**: Vector databases aid in retrieving relevant content for summarization or classification tasks<sup>24</sup>.
+   - **Why?**: Vector databases aid in retrieving relevant content for summarization or classification tasks<sup>[24](#footnote24)</sup>.
 
 5. **Sentiment Analysis**:
    - **Scenario**: Analyzing sentiment in user-generated content.
-   - **Why?**: Vector databases help retrieve relevant examples for sentiment analysis<sup>24</sup>.
+   - **Why?**: Vector databases help retrieve relevant examples for sentiment analysis<sup>[24](#footnote24)</sup>.
 
 # Vector Database vs. Knowledge Graph: Making the Right Choice When Implementing RAG
 
@@ -273,58 +273,58 @@ Understanding these factors will help IT leaders and CIOs make informed decision
 
 # References
 
-(1) "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks" [Original paper on RAG by Facebook AI](https://arxiv.org/abs/2005.11401)
+<a name="footnote1">1</a>: "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks" [Original paper on RAG by Facebook AI](https://arxiv.org/abs/2005.11401)
 
-(2) "Retrieval-augmented Generation (RAG): A Comprehensive Guide" - This guide provides an in-depth look at RAG systems, explaining how they combine information retrieval with text generation. [Datastax Guide on RAG](https://www.datastax.com/guides/what-is-retrieval-augmented-generation)
+<a name="footnote2">2</a>: "Retrieval-augmented Generation (RAG): A Comprehensive Guide" - This guide provides an in-depth look at RAG systems, explaining how they combine information retrieval with text generation. [Datastax Guide on RAG](https://www.datastax.com/guides/what-is-retrieval-augmented-generation)
 
-(3) "RAG: How Retrieval Augmented Generation Systems Work" - This article discusses how RAG enhances generative AI and the key considerations for implementing RAG systems. [Willowtree on RAG](https://www.willowtreeapps.com/craft/retrieval-augmented-generation)
+<a name="footnote3">3</a>: "RAG: How Retrieval Augmented Generation Systems Work" - This article discusses how RAG enhances generative AI and the key considerations for implementing RAG systems. [Willowtree on RAG](https://www.willowtreeapps.com/craft/retrieval-augmented-generation)
 
-(4) "Evaluation of Retrieval-Augmented Generation: A Survey" - This survey paper provides a comprehensive evaluation of RAG systems and their impact on natural language processing. [Arxiv Survey on RAG](https://arxiv.org/abs/2405.07437)
+<a name="footnote4">4</a>: "Evaluation of Retrieval-Augmented Generation: A Survey" - This survey paper provides a comprehensive evaluation of RAG systems and their impact on natural language processing. [Arxiv Survey on RAG](https://arxiv.org/abs/2405.07437)
 
-(5) "What is RAG? - Retrieval-Augmented Generation Explained" - AWS explains the process of optimizing large language models with RAG by referencing an authoritative knowledge base. [AWS Explanation of RAG](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
+<a name="footnote5">5</a>: "What is RAG? - Retrieval-Augmented Generation Explained" - AWS explains the process of optimizing large language models with RAG by referencing an authoritative knowledge base. [AWS Explanation of RAG](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
 
-(6) "The Ultimate Guide to Retrieval-Augmented Generation (RAG)" - This guide explores how RAG combines retrieval-based and generation-based models to revolutionize natural language processing. [Pareto AI on RAG](https://pareto.ai/blog/retrieval-augmented-generation)
+<a name="footnote6">6</a>: "The Ultimate Guide to Retrieval-Augmented Generation (RAG)" - This guide explores how RAG combines retrieval-based and generation-based models to revolutionize natural language processing. [Pareto AI on RAG](https://pareto.ai/blog/retrieval-augmented-generation)
    
-(7) "A Survey on Retrieval-Augmented Text Generation for Large Language Models" - This paper offers a detailed perspective on RAG from the retrieval viewpoint. [Read more](https://arxiv.org/abs/2404.10981).
-   
-(8) IBM Research Blog - An article explaining what RAG is and how it improves LLM-generated responses. [Read more](https://research.ibm.com/blog/retrieval-augmented-generation-RAG).
+<a name="footnote7">7</a>: "A Survey on Retrieval-Augmented Text Generation for Large Language Models" - This paper offers a detailed perspective on RAG from the retrieval viewpoint. [Read more](https://arxiv.org/abs/2404.10981).
 
-(9) Azure AI Search | Microsoft Learn - An overview of RAG and its integration with generative AI in the Azure platform. [Read more](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview).
+<a name="footnote8">8</a>: IBM Research Blog - An article explaining what RAG is and how it improves LLM-generated responses. [Read more](https://research.ibm.com/blog/retrieval-augmented-generation-RAG).
 
-(10) High-Level Concepts (RAG). (https://docs.llamaindex.ai/en/stable/getting_started/concepts/)
+<a name="footnote9">9</a>: Azure AI Search | Microsoft Learn - An overview of RAG and its integration with generative AI in the Azure platform. [Read more](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview).
 
-(11)Advanced RAG Algorithms to Optimize Retrieval https://www.comet.com/site/blog/advanced-rag-algorithms-optimize-retrieval/
+<a name="footnote10">10</a>: High-Level Concepts (RAG). (https://docs.llamaindex.ai/en/stable/getting_started/concepts/)
 
-(12)10 Ways to Improve the Performance of Retrieval Augmented Generation Systems https://towardsdatascience.com/10-ways-to-improve-the-performance-of-retrieval-augmented-generation-systems-5fa2cee7cd5c
+<a name="footnote11">11</a>: Advanced RAG Algorithms to Optimize Retrieval https://www.comet.com/site/blog/advanced-rag-algorithms-optimize-retrieval/
 
-(13)How to Improve RAG Performance: 5 Key Techniques with Examples https://www.datacamp.com/tutorial/how-to-improve-rag-performance-5-key-techniques-with-examples
+<a name="footnote12">12</a>: 10 Ways to Improve the Performance of Retrieval Augmented Generation Systems https://towardsdatascience.com/10-ways-to-improve-the-performance-of-retrieval-augmented-generation-systems-5fa2cee7cd5c
 
-(14) RAG Value Chain: Retrieval Strategies in Information Augmentation for Large Language Models https://medium.com/@abhinavkimothi/rag-value-chain-retrieval-strategies-in-information-augmentation-for-large-language-models-3a44845e1e26#:~:text=According%20to%20LangChain's%202023%20State,Multi%2Dquery%20and%20time%20weighted.
+<a name="footnote13">13</a>: How to Improve RAG Performance: 5 Key Techniques with Examples https://www.datacamp.com/tutorial/how-to-improve-rag-performance-5-key-techniques-with-examples
 
-(15) RAG with a Graph database | OpenAI Cookbook.(https://cookbook.openai.com/examples/rag_with_graph_db)
+<a name="footnote14">14</a>: RAG Value Chain: Retrieval Strategies in Information Augmentation for Large Language Models https://medium.com/@abhinavkimothi/rag-value-chain-retrieval-strategies-in-information-augmentation-for-large-language-models-3a44845e1e26#:~:text=According%20to%20LangChain's%202023%20State,Multi%2Dquery%20and%20time%20weighted.
 
-(16) Improving RAG performance: Introducing GraphRAG - Lettria. (https://www.lettria.com/blogpost/improving-rag-performance-introducing-graphrag)
+<a name="footnote15">15</a>: RAG with a Graph database | OpenAI Cookbook.(https://cookbook.openai.com/examples/rag_with_graph_db)
 
-(17) Graph Data Models for RAG Applications - Graph Database & Analytics. (https://neo4j.com/developer-blog/graph-data-models-rag-applications/)
+<a name="footnote16">16</a>: Improving RAG performance: Introducing GraphRAG - Lettria. (https://www.lettria.com/blogpost/improving-rag-performance-introducing-graphrag)
 
-(18) Implementing Graph RAG with NebulaGraph. (https://www.nebula-graph.io/posts/implement_graph_rag_with_nebulagraph)
+<a name="footnote17">17</a>: Graph Data Models for RAG Applications - Graph Database & Analytics. (https://neo4j.com/developer-blog/graph-data-models-rag-applications/)
 
-(19) Overview of RAG Approaches with Vector Databases. https://www.youtube.com/watch?v=twM_9CM_3RY.
+<a name="footnote18">18</a>: Implementing Graph RAG with NebulaGraph. (https://www.nebula-graph.io/posts/implement_graph_rag_with_nebulagraph)
 
-(20) Optimizing RAG: A Guide to Choosing the Right Vector Database. https://medium.com/@mutahar789/optimizing-rag-a-guide-to-choosing-the-right-vector-database-480f71a33139.
+<a name="footnote19">19</a>: Overview of RAG Approaches with Vector Databases. https://www.youtube.com/watch?v=twM_9CM_3RY.
 
-(21) RAG and Vector Search: Better Together for AI. https://www.capellasolutions.com/blog/rag-and-vector-search-better-together-for-ai.
+<a name="footnote20">20</a>: Optimizing RAG: A Guide to Choosing the Right Vector Database. https://medium.com/@mutahar789/optimizing-rag-a-guide-to-choosing-the-right-vector-database-480f71a33139.
 
-(22) Building a RAG Application using LLM and Vector Database. https://medium.com/@niren.p.pai/building-a-rag-application-using-llm-and-vector-database-555db9a8fbe5.
+<a name="footnote21">21</a>: RAG and Vector Search: Better Together for AI. https://www.capellasolutions.com/blog/rag-and-vector-search-better-together-for-ai.
 
-(23) The Secret Sauce of RAG: Vector Search and Embeddings. https://www.thecloudgirl.dev/blog/the-secret-sauce-of-rag-vector-search-and-embeddings.
+<a name="footnote22">22</a>: Building a RAG Application using LLM and Vector Database. https://medium.com/@niren.p.pai/building-a-rag-application-using-llm-and-vector-database-555db9a8fbe5.
 
-(24) Vector Search RAG Tutorial – Combine Your Data with LLMs with Advanced Search. https://www.youtube.com/watch?v=JEBDfGqrAUA.
+<a name="footnote23">23</a>: The Secret Sauce of RAG: Vector Search and Embeddings. https://www.thecloudgirl.dev/blog/the-secret-sauce-of-rag-vector-search-and-embeddings.
 
-(25) Evaluating RAG Performance with Vector Databases | BLEU, ROUGE, and RAGAS. https://www.youtube.com/watch?v=yO7-VhtWWno.
+<a name="footnote24">24</a>: Vector Search RAG Tutorial – Combine Your Data with LLMs with Advanced Search. https://www.youtube.com/watch?v=JEBDfGqrAUA.
 
-(26)Vector Databases vs Graph Databases for Large Language Models https://medium.com/@vkrntkmrsngh/vector-databases-vs-graph-databases-for-large-language-models-33f795f4eda2
+<a name="footnote25">25</a>: Evaluating RAG Performance with Vector Databases | BLEU, ROUGE, and RAGAS. https://www.youtube.com/watch?v=yO7-VhtWWno.
 
-(27)Vector Database vs. Knowledge Graph: Making the Right Choice When Implementing RAG https://www.cio.com/article/1308631/vector-database-vs-knowledge-graph-making-the-right-choice-when-implementing-rag.html
+<a name="footnote26">26</a>: Vector Databases vs Graph Databases for Large Language Models https://medium.com/@vkrntkmrsngh/vector-databases-vs-graph-databases-for-large-language-models-33f795f4eda2
 
-(28)RAG: Vector Databases vs Knowledge Graphs? https://medium.com/@ahmedbehairy/rag-vector-databases-vs-knowledge-graphs-f22697b1a940
+<a name="footnote27">27</a>: Vector Database vs. Knowledge Graph: Making the Right Choice When Implementing RAG https://www.cio.com/article/1308631/vector-database-vs-knowledge-graph-making-the-right-choice-when-implementing-rag.html
+
+<a name="footnote28">28</a>: RAG: Vector Databases vs Knowledge Graphs? https://medium.com/@ahmedbehairy/rag-vector-databases-vs-knowledge-graphs-f22697b1a940
