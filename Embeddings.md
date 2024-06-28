@@ -1,13 +1,15 @@
 An **embedding** is a numerical representation of a real-world object, such as words, images, or videos. These representations capture the semantic meaning of the object, making them useful for various applications.
 For example, consider a sentence like "What is the main benefit of voting?" We can create an embedding for this sentence, represented as a vector (e.g., [0.84, 0.42, ..., 0.02]). This vector encodes the meaning of the sentence.
 
-![image](https://github.com/runtimerevolution/labs/assets/112856862/91097d1d-3e9d-4aac-b118-e443341760cc)
-Image from https://qdrant.tech/articles/what-are-embeddings/
-
+| ![image](https://github.com/runtimerevolution/labs/assets/112856862/91097d1d-3e9d-4aac-b118-e443341760cc) | 
+|:--:| 
+| *The process for turning raw data into embeddings and placing them into the vector space<sup>[12](#footnote12)</sup>* |
 
 Embeddings can represent a wide variety of objects and data types. Common examples of things that can be embedded include:
 
-![image](https://github.com/runtimerevolution/labs/assets/112856862/80f74760-ddfb-4ea1-a13d-7a4ec967d20f)
+| ![image](https://github.com/runtimerevolution/labs/assets/112856862/80f74760-ddfb-4ea1-a13d-7a4ec967d20f) | 
+|:--:| 
+| *The process for turning raw data into embeddings and placing them into the vector space<sup>[12](#footnote12)</sup>* |
 
    - **Word Embeddings**: These represent words in a continuous vector space. Word2Vec, GloVe, and FastText are popular word embedding techniques.
    - **Image Embeddings**: Images can be embedded into vectors, allowing us to compare and analyze them. Convolutional neural networks (CNNs) often generate image embeddings.
@@ -198,3 +200,5 @@ When choosing an embedding model for our project there are a few things one must
 <a name="footnote10">10</a>: https://openai.com/_next/static/chunks/1420.023ea14fc18e2250.js%29.
 
 <a name="footnote11">11</a>: Mastering RAG: How to Select an Embedding Model (https://www.rungalileo.io/blog/mastering-rag-how-to-select-an-embedding-model)
+
+<a name="footnote12">12</a>: What are Vector Embeddings? (https://qdrant.tech/articles/what-are-embeddings/)
