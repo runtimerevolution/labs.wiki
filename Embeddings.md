@@ -1,4 +1,4 @@
-## An **embedding** is a numerical representation of a real-world object, such as words, images, or videos. These representations capture the semantic meaning of the object, making them useful for various applications.
+An **embedding** is a numerical representation of a real-world object, such as words, images, or videos. These representations capture the semantic meaning of the object, making them useful for various applications.
 For example, consider a sentence like "What is the main benefit of voting?" We can create an embedding for this sentence, represented as a vector (e.g., [0.84, 0.42, ..., 0.02]). This vector encodes the meaning of the sentence.
 
 ![image](https://github.com/runtimerevolution/labs/assets/112856862/91097d1d-3e9d-4aac-b118-e443341760cc)
@@ -176,6 +176,8 @@ When choosing an embedding model for our project there are a few things one must
    - all-minilm
 
 # References
+
+[^1]: This is the footnote.
 
 (1) Getting Started With Embeddings - Hugging Face. https://huggingface.co/blog/getting-started-with-embeddings.
 
