@@ -2,14 +2,14 @@ An **embedding** is a numerical representation of a real-world object, such as w
 For example, consider a sentence like "What is the main benefit of voting?" We can create an embedding for this sentence, represented as a vector (e.g., [0.84, 0.42, ..., 0.02]). This vector encodes the meaning of the sentence.
 
 | ![image](https://github.com/runtimerevolution/labs/assets/112856862/91097d1d-3e9d-4aac-b118-e443341760cc) | 
-|:--:| 
-| *The process for turning raw data into embeddings and placing them into the vector space<sup>[12](#footnote12)</sup>* |
+|:-:| 
+| The process for turning raw data into embeddings and placing them into the vector space<sup>[12](#footnote12)</sup> |
 
 Embeddings can represent a wide variety of objects and data types. Common examples of things that can be embedded include:
 
 | ![image](https://github.com/runtimerevolution/labs/assets/112856862/80f74760-ddfb-4ea1-a13d-7a4ec967d20f) | 
-|:--:| 
-| *The process for turning raw data into embeddings and placing them into the vector space<sup>[12](#footnote12)</sup>* |
+|:-:| 
+| Types of objects that can be embedded<sup>[13](#footnote13)</sup> |
 
    - **Word Embeddings**: These represent words in a continuous vector space. Word2Vec, GloVe, and FastText are popular word embedding techniques.
    - **Image Embeddings**: Images can be embedded into vectors, allowing us to compare and analyze them. Convolutional neural networks (CNNs) often generate image embeddings.
@@ -96,16 +96,25 @@ When choosing an embedding model for our project there are a few things one must
       - Beneficial for specialized domains with rare terms (e.g., medical field).
       - Overcome limitations of Bag-of-Words (BOW) models.
 
-<p align="center">
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*SVdQ8bX8WmYwuT4AWdCUEw.png">
-</p>
+<div align="center">
+
+| ![image](https://miro.medium.com/v2/resize:fit:720/format:webp/1*SVdQ8bX8WmYwuT4AWdCUEw.png) | 
+|:-:|
+|Sparse Vectors vs Dense Vectors<sup>[14](#footnote14)</sup> |
+
+</div>
 
    - Multi-Vector Embeddings (ColBERT):
       - Late interaction models where query and document representations interact after encoding.
       - Efficient for large document collections due to pre-computed document representations.
-<p align="center">
-  <img src="https://miro.medium.com/v2/resize:fit:640/format:webp/1*4CR1-EQhkWmEd2qtlni1pA.png">
-</p>
+
+<div align="center">
+
+| ![image](https://miro.medium.com/v2/resize:fit:640/format:webp/1*4CR1-EQhkWmEd2qtlni1pA.png) | 
+|:-:|
+|ColBERT — Late Interaction Models<sup>[15](#footnote15)</sup> |
+
+</div>
 
    - Long Context Embeddings:
       - Address challenges in embedding long documents.
@@ -143,26 +152,26 @@ When choosing an embedding model for our project there are a few things one must
 
    The process of selecting an optimal embedding model for a Retrieval-Augmented Generation (RAG) system can be enhanced by using chunk attribution to identify which model best fits a specific use case. Galileo’s GenAI Studio offers a practical demonstration using 10-K annual financial reports from Nvidia over the past four years.
 
-   - Data Preparation
-      - Retrieval and Parsing: The 10-K reports are parsed using the PyPDF library, producing approximately 700 large text chunks.
-      - Question Generation: GPT-turbo with a zero-shot instruction prompt generates a question for each chunk. A subset of 100 chunks is randomly selected to ensure questions cover all reports.
+- Data Preparation
+   - Retrieval and Parsing: The 10-K reports are parsed using the PyPDF library, producing approximately 700 large text chunks.
+   - Question Generation: GPT-turbo with a zero-shot instruction prompt generates a question for each chunk. A subset of 100 chunks is randomly selected to ensure questions cover all reports.
 
-   - Evaluation Metrics
-      - RAG Metrics:
-         - Chunk Attribution: Boolean metric indicating whether a chunk contributed to the response.
-         - Chunk Utilization: Measures the extent of chunk text used in responses.
-         - Completeness: Assesses how much of the provided context was used in generating a response.
-         - Context Adherence: Evaluates if the LLM’s output aligns with the given context.
+- Evaluation Metrics
+   - RAG Metrics:
+      - Chunk Attribution: Boolean metric indicating whether a chunk contributed to the response.
+      - Chunk Utilization: Measures the extent of chunk text used in responses.
+      - Completeness: Assesses how much of the provided context was used in generating a response.
+      - Context Adherence: Evaluates if the LLM’s output aligns with the given context.
 
-   - Safety Metrics:
-      - Private Identifiable Information (PII): Flags instances of PII such as credit card numbers and email addresses.
-      - Toxicity: Binary classification to detect hateful or toxic information.
-      - Tone: Classifies response tone into nine emotional categories.
+- Safety Metrics:
+   - Private Identifiable Information (PII): Flags instances of PII such as credit card numbers and email addresses.
+   - Toxicity: Binary classification to detect hateful or toxic information.
+   - Tone: Classifies response tone into nine emotional categories.
 
-   - System Metrics:
-      - Latency: Measures the response time of LLM calls.
+- System Metrics:
+   - Latency: Measures the response time of LLM calls.
 
-   - Workflow for Model Evaluation
+- Workflow for Model Evaluation
 
   A function is created to run various sweep parameters, testing different embedding models to identify the optimal one. Steps include:
     1. Loading the embedding model.
@@ -172,7 +181,7 @@ When choosing an embedding model for our project there are a few things one must
     5. Preparing Galileo callback with metrics and tags.
     6. Running the chain with questions to generate answers.
 
-   - Failure Analysis
+- Failure Analysis
 
     Instances with an attribution score of 0 (indicating retrieval failure) can be easily identified. For example, failures occurred when    chunks mentioned income tax but did not reference the specific year in question.
 
@@ -230,3 +239,9 @@ When choosing an embedding model for our project there are a few things one must
 <a name="footnote11">11</a>: Mastering RAG: How to Select an Embedding Model (https://www.rungalileo.io/blog/mastering-rag-how-to-select-an-embedding-model)
 
 <a name="footnote12">12</a>: What are Vector Embeddings? (https://qdrant.tech/articles/what-are-embeddings/)
+
+<a name="footnote13">13</a>: What are Vector Embeddings? (https://www.techtarget.com/searchenterpriseai/definition/vector-embeddings)
+
+<a name="footnote14">14</a>: Dense Vectors in Natural Language Processing (https://medium.com/@yasindusanjeewa8/dense-vectors-in-natural-language-processing-06818dff5cd7)
+
+<a name="footnote15">15</a>: ColBERT — A Late Interaction Model For Semantic Search (https://medium.com/@zz1409/colbert-a-late-interaction-model-for-semantic-search-da00f052d30e)
