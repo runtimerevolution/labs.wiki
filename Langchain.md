@@ -85,8 +85,8 @@ LangChain offers various types of output parsers tailored to different needs. He
 These output parsers in LangChain enhance the versatility and usability of language model outputs, ensuring they align seamlessly with diverse application requirements.
 
 
-#References
+# References
 
-(1)Memory in LangChain: A Deep Dive into Persistent Context https://www.comet.com/site/blog/memory-in-langchain-a-deep-dive-into-persistent-context/
+(1) Memory in LangChain: A Deep Dive into Persistent Context https://www.comet.com/site/blog/memory-in-langchain-a-deep-dive-into-persistent-context/
 
-(2)Mastering Output Parsing in LangChain https://www.comet.com/site/blog/mastering-output-parsing-in-langchain/
+(2) Mastering Output Parsing in LangChain https://www.comet.com/site/blog/mastering-output-parsing-in-langchain/
