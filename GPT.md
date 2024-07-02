@@ -24,3 +24,7 @@ GPT models are trained using massive language datasets consisting of hundreds of
 
 6. Build interactive voice assistants
    - The GPT models allow you to build intelligent interactive voice assistants. GPT models can produce chatbots with conversational AI capabilities using human-like behaviour and responses when paired with other AI technologies.
+
+# References
+
+<a name="footnote1">1</a>: "What is GPT?" (https://aws.amazon.com/what-is/gpt/)
