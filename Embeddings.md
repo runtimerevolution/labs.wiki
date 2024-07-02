@@ -7,6 +7,7 @@ For example, consider a sentence like "What is the main benefit of voting?" We c
 
 Embeddings can represent a wide variety of objects and data types. Common examples of things that can be embedded include:
 
+# Types of objects
 | ![image](https://github.com/runtimerevolution/labs/assets/112856862/80f74760-ddfb-4ea1-a13d-7a4ec967d20f) | 
 |:-:| 
 | Types of objects that can be embedded<sup>[13](#footnote13)</sup> |
@@ -18,7 +19,7 @@ Embeddings can represent a wide variety of objects and data types. Common exampl
    - **Entity Embeddings**: Represent entities (e.g., users, products) in recommendation systems.
    - **Time Series Embeddings**: Useful for time-dependent data (e.g., stock prices, sensor readings).
 
-**2. Applications of Embeddings:**
+# Applications of Embeddings
    - **Search Engines**: Google uses embeddings to match text queries to relevant documents or web pages.
    - **Recommendation Systems**: Embeddings help recommend products, movies, or music based on user preferences.
    - **Chatbots**: Chatbots use embeddings to understand user input and generate contextually relevant responses.
