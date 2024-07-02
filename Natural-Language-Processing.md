@@ -2,7 +2,7 @@
 
 # Key steps involved in NLP
 
-   1. Tokenization
+   1. [[Tokenization]]
    2. Text cleaning and preprocessing
    3. Part-of-Speech (PoS tagging) - in order to understand the syntactic structure of the text
    4. Text parsing
