@@ -143,21 +143,21 @@ When choosing an embedding model for our project there are a few things one must
       - It's essential to evaluate embeddings on your own dataset to find the optimal model.
 
    - Chunk Attribution:
-      - In scenarios where raw text is available, assessing retrieval-at-generation (RAG) performance on user queries is crucial.
+      - In scenarios where raw text is available, assessing retrieval-at-generation ([[RAG]]) performance on user queries is crucial.
       - **Chunk attribution** helps identify which retrieved chunks or documents were used by the model to generate an answer.
       - An attribution score of 0 indicates that necessary documents weren't retrieved.
       - The average score represents the ratio of utilized chunks at a run level.
 
-3. **Choosing the Right Embedding Model for RAG Systems**:
+3. **Choosing the Right Embedding Model for [[RAG]] Systems**:
 
-   The process of selecting an optimal embedding model for a Retrieval-Augmented Generation (RAG) system can be enhanced by using chunk attribution to identify which model best fits a specific use case. Galileo’s GenAI Studio offers a practical demonstration using 10-K annual financial reports from Nvidia over the past four years.
+   The process of selecting an optimal embedding model for a Retrieval-Augmented Generation ([[RAG]]) system can be enhanced by using chunk attribution to identify which model best fits a specific use case. Galileo’s GenAI Studio offers a practical demonstration using 10-K annual financial reports from Nvidia over the past four years.
 
 - Data Preparation
    - Retrieval and Parsing: The 10-K reports are parsed using the PyPDF library, producing approximately 700 large text chunks.
    - Question Generation: GPT-turbo with a zero-shot instruction prompt generates a question for each chunk. A subset of 100 chunks is randomly selected to ensure questions cover all reports.
 
 - Evaluation Metrics
-   - RAG Metrics:
+   - [[RAG]] Metrics:
       - Chunk Attribution: Boolean metric indicating whether a chunk contributed to the response.
       - Chunk Utilization: Measures the extent of chunk text used in responses.
       - Completeness: Assesses how much of the provided context was used in generating a response.
