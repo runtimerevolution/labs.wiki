@@ -87,12 +87,12 @@ When choosing an embedding model for our project there are a few things one must
 
 
 2. **Types of embeddings**:
-   - Dense Embeddings:
+   - [[Dense Embeddings]]:
       - Dense embeddings are continuous, real-valued vectors that capture overall semantic meaning.
       - Suitable for tasks like dense retrieval and semantic search.
       - Examples include embeddings from models like OpenAI's Ada or sentence transformers.
 
-   - Sparse Embeddings:
+   - [[Sparse Embeddings]]:
       - Sparse embeddings emphasize relevant information by having most values as zero.
       - Beneficial for specialized domains with rare terms (e.g., medical field).
       - Overcome limitations of Bag-of-Words (BOW) models.
