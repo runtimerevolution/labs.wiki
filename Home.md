@@ -1,6 +1,6 @@
 Welcome to the labs wiki!
 
-- [[Home|https://github.com/runtimerevolution/labs/wiki]]
+[[Home|https://github.com/runtimerevolution/labs/wiki]]
 - [[Embeddings]]
 - [[GPT]]
 - [[Langchain]]
