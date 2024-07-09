@@ -13,13 +13,13 @@
    
 Several tools and libraries support NLP tasks, including:
 
-- **Natural Language Toolkit (NLTK)**: A leading platform for building Python programs to work with human language data.
+- **[[Natural Language Toolkit (NLTK)|https://www.nltk.org/]]**: A leading platform for building Python programs to work with human language data.
 
-- **spaCy**: A library for advanced NLP in Python, designed specifically for production use.
+- **[[spaCy|https://spacy.io/]]**: A library for advanced NLP in Python, designed specifically for production use.
 
-- **Gensim**: A library for topic modeling and document similarity analysis.
+- **[[Gensim|https://radimrehurek.com/gensim/]]**: A library for topic modeling and document similarity analysis.
 
-- **PyTorch-NLP**: A library built on top of the PyTorch which provides tools for a range of NLP tasks (sequence tagging, language modeling, and machine translation)
+- **[[PyTorch-NLP|https://pytorch.org/]]**: A library built on top of the PyTorch which provides tools for a range of NLP tasks (sequence tagging, language modeling, and machine translation)
 
 # Major Challenges 
 
