@@ -66,8 +66,7 @@ The test flow is presented below.
 ```mermaid
 stateDiagram-v2
     start --> Initialize_text_samples
-    Initialize_text_samples --> Initialize_lengths
-    Initialize_lengths --> Perform_SpaCy_summarization
+    Initialize_text_samples --> Perform_SpaCy_summarization
     Perform_SpaCy_summarization --> Record_SpaCy_results
     Record_SpaCy_results --> Perform_Hugging_Face_summarization
     Perform_Hugging_Face_summarization --> Record_Hugging_Face_results
@@ -80,3 +79,17 @@ stateDiagram-v2
 ## Flow states
 
 ### Initialize_text_samples
+
+There were used 7 sample texts for testing, 3 of them were just random text from a random subjects, the other 4 were real-life github issues.
+These texts ranged from 42 to 1518 characters in length.
+For each sample there were created 6 reference summaries of around the following lengths: 50, 100, 200, 300, 500, 1000.
+These summaries were created for performance evaluation purposes. At the final stage of this flow, the summaries produced by each function described above will be scored, by comparing them to these reference summaries.
+
+Note: When the reference length is greater then the length of the text, the reference summary is equal to the original sample text.
+
+### Perform_SpaCy_summarization
+
+For each text sample and reference length, there is created a summary by using the `spacy_summarization` method.
+
+### Record_SpaCy_results
+
