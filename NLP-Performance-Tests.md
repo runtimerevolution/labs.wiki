@@ -61,31 +61,16 @@ Both methods are useful depending on the requirements and constraints of the tas
 
 # The test flow
 
-```
+```mermaid
 stateDiagram-v2
-    state "Start" as start
-    state "Initialize Text Samples" as initText
-    state "Initialize Lengths" as initLengths
-    state "SpaCy Summarization" as spacySummarization
-    state "Record SpaCy Results" as recordSpacy
-    state "Hugging Face Summarization" as hfSummarization
-    state "Record Hugging Face Results" as recordHF
-    state "Evaluate Summary Quality" as evalQuality
-    state "Combine Results" as combineResults
-    state "Save Combined Results" as saveCombined
-
-    start --> initText: Start the process
-    initText --> initLengths: Initialize text samples
-    initLengths --> spacySummarization: Initialize lengths
-    spacySummarization --> recordSpacy: Perform SpaCy summarization
-    recordSpacy --> hfSummarization: Record SpaCy results
-    hfSummarization --> recordHF: Perform Hugging Face summarization
-    recordHF --> evalQuality: Record Hugging Face results
-    evalQuality --> combineResults: Evaluate summary quality
-    combineResults --> saveCombined: Combine results for comparison
-    saveCombined --> End: Save combined results
-
-    state End {
-        [*] --> endState
-    }
+    start --> Initialize_text_samples
+    Initialize_text_samples --> Initialize_lengths
+    Initialize_lengths --> Perform_SpaCy_summarization
+    Perform_SpaCy_summarization --> Record_SpaCy_results
+    Record_SpaCy_results --> Perform_Hugging_Face_summarization
+    Perform_Hugging_Face_summarization --> Record_Hugging_Face_results
+    Record_Hugging_Face_results --> Evaluate_summary_quality
+    Evaluate_summary_quality --> Combine_results_for_comparison
+    Combine_results_for_comparison --> Save_combined_results
+    Save_combined_results --> End
 ```
