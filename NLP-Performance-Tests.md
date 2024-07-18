@@ -139,3 +139,10 @@ After scoring each and every single summary of both methods, these are put toget
 Finally, the results are stored in a CSV file.
 
 
+# Results
+
+  | spacy | huggingface
+-- | -- | --
+total execution time (seconds) | 15.29 | 496.37
+average execution time (seconds/summary) | 0.36 | 11.82
+
