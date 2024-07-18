@@ -166,7 +166,7 @@ The execution times indicate a significant difference in time performance betwee
 | Lower than 20% | 12 | 9 |
 
 
-| ref_length | library | average quality | standard deviation | norrmalized std dev | score |
+| Ref Length | Method | Average Quality | Standard Deviation | Normalized Std Deviation | Score |
 | -- | -- | -- | -- | -- | -- |
 | 1000 | spacy | 73.09% | 0.27 | 0.64 | 0.58 |
 | 500 | spacy | 56.54% | 0.31 | 0.76 | 0.42 |
