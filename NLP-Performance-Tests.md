@@ -165,3 +165,20 @@ The execution times indicate a significant difference in time performance betwee
 | Between 20% and 40% | 12 | 25 |
 | Lower than 20% | 12 | 9 |
 
+
+| ref_length | library | average quality | standard deviation | norrmalized std dev | score |
+| -- | -- | -- | -- | -- | -- |
+| 1000 | spacy | 73.09% | 0.27 | 0.64 | 0.58 |
+| 500 | spacy | 56.54% | 0.31 | 0.76 | 0.42 |
+| 1000 | huggingface | 43.57% | 0.26 | 0.58 | 0.35 |
+| 500 | huggingface | 40.13% | 0.25 | 0.57 | 0.33 |
+| 300 | huggingface | 39.33% | 0.26 | 0.59 | 0.32 |
+| 300 | spacy | 46.75% | 0.37 | 1.00 | 0.31 |
+| 200 | huggingface | 30.22% | 0.10 | 0.00 | 0.30 |
+| 100 | huggingface | 27.18% | 0.12 | 0.11 | 0.26 |
+| 200 | spacy | 34.44% | 0.31 | 0.79 | 0.25 |
+| 100 | spacy | 31.50% | 0.31 | 0.79 | 0.23 |
+| 50 | huggingface | 22.25% | 0.29 | 0.69 | 0.17 |
+| 50 | spacy | 23.79% | 0.34 | 0.89 | 0.17 |
+
+
