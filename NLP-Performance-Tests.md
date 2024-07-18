@@ -226,3 +226,5 @@ These changes make huggingface the highest performer in terms of best quality co
 | 50 | huggingface | 22.25% | 0.29 | 1.00 | 0.15 |
 | 50 | spacy | 11.09% | 0.06 | 0.00 | 0.11 |
 
+Across most reference lengths and methods, the average quality and score decreased from the raw table to the processed table. Standard deviation and normalised standard deviation also showed a general decrease, indicating less variability in the second set of results.
+Despite all of these differences, the rank stayed unaltered .
