@@ -154,3 +154,14 @@ For each method, we generated 42 summaries (7 sample texts * 6 reference lengths
 The execution times indicate a significant difference in time performance between the two summarization methods. SpaCy is much faster, generating summaries in an average of 0.36 seconds per summary, compared to Hugging Face, which takes an average of 11.82 seconds per summary. This suggests that while Hugging Face may offer more advanced summarization capabilities, SpaCy is considerably more efficient for generating summaries quickly. The choice between these methods should consider both the quality of the summaries and the available computational resources.
 
 
+## Raw Quality Results
+
+
+| Quality Range | Spacy Count | Huggingface Count |
+| -- | -- | -- |
+| Higher than 80% | 10 | 4 |
+| Between 60% and 80% | 1 | 0 |
+| Between 40% and 60% | 7 | 4 |
+| Between 20% and 40% | 12 | 25 |
+| Lower than 20% | 12 | 9 |
+
