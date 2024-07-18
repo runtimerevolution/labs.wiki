@@ -189,9 +189,14 @@ The table below provides a detailed comparison of text quality metrics for two N
 | 50 | huggingface | 22.25% | 0.29 | 0.69 | 0.17 |
 | 50 | spacy | 23.79% | 0.34 | 0.89 | 0.17 |
 
-The data reveals that Spacy generally produces higher average quality scores than Huggingface across most reference lengths, with notable differences in standard deviations and normalized deviations, indicating varying levels of consistency in quality assessment between the two methods.
+The results show that Spacy generally produces higher average quality scores than Huggingface across most reference lengths, with notable differences in standard deviations and normalized deviations, indicating varying levels of consistency in quality assessment between the two methods.
 
 ## Processed Quality Results
+
+In the beginning of the explanation of the flow states, we pointed out one important fact: *"If the reference length is greater than the text length, the reference summary is the same as the original text."*
+This means that, for each reference length greater than the sample text, the spacy method will perform at 100% and huggingface will repeat the last score. This results in repeated summary scores. For that reason, it was decided to remove those repeated scores, in order to better reflect the true score of each method.
+
+### Comparison of Text Quality Ranges
 
 | Quality Range | Spacy Count | Huggingface Count |
 | -- | -- | -- |
@@ -200,6 +205,11 @@ The data reveals that Spacy generally produces higher average quality scores tha
 | Between 40% and 60% | 7 | 4 |
 | Between 20% and 40% | 11 | 20 |
 | Lower than 20% | 12 | 9 |
+
+The most significant changes are observed in the "Higher than 80%" quality range, where the Spacy count decreases by 10 and the Huggingface count decreases by 2. In the "Between 20% and 40%" quality range, both counts decrease slightly, with Spacy decreasing by 1 and Huggingface by 5. There are no changes in the rest of the quality ranges for both Spacy and Huggingface counts.
+These changes make huggingface the highest performer in terms of best quality counts.
+
+### Comparative Analysis of Text Quality Metrics Across Different Reference Lengths
 
 | Ref Length | Method | Average Quality | Standard Deviation | Normalised Std Deviation | Score |
 | -- | -- | -- | -- | -- | -- |
