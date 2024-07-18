@@ -61,7 +61,7 @@ Both methods are useful depending on the requirements and constraints of the tas
 
 # The test flow
 
-mermaid```
+```
 stateDiagram-v2
     state "Start" as start
     state "Initialize Text Samples" as initText
