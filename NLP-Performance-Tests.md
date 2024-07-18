@@ -61,6 +61,8 @@ Both methods are useful depending on the requirements and constraints of the tas
 
 # The test flow
 
+The test flow is presented below.
+
 ```mermaid
 stateDiagram-v2
     start --> Initialize_text_samples
@@ -74,3 +76,7 @@ stateDiagram-v2
     Combine_results_for_comparison --> Save_combined_results
     Save_combined_results --> End
 ```
+
+## Flow states
+
+### Initialize_text_samples
