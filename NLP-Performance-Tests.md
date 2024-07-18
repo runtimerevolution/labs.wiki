@@ -58,3 +58,34 @@ This method implements a custom extractive summarization technique using SpaCy f
   - **Cons**: May not capture the context and nuances as effectively as a transformer-based model, since it relies on word frequency and sentence scoring.
 
 Both methods are useful depending on the requirements and constraints of the task at hand. The `summarization` method is suitable for generating more coherent and contextually accurate summaries, while the `spacy_summarization` method is suitable for quick and resource-efficient summarization tasks.
+
+# The test flow
+
+mermaid```
+stateDiagram-v2
+    state "Start" as start
+    state "Initialize Text Samples" as initText
+    state "Initialize Lengths" as initLengths
+    state "SpaCy Summarization" as spacySummarization
+    state "Record SpaCy Results" as recordSpacy
+    state "Hugging Face Summarization" as hfSummarization
+    state "Record Hugging Face Results" as recordHF
+    state "Evaluate Summary Quality" as evalQuality
+    state "Combine Results" as combineResults
+    state "Save Combined Results" as saveCombined
+
+    start --> initText: Start the process
+    initText --> initLengths: Initialize text samples
+    initLengths --> spacySummarization: Initialize lengths
+    spacySummarization --> recordSpacy: Perform SpaCy summarization
+    recordSpacy --> hfSummarization: Record SpaCy results
+    hfSummarization --> recordHF: Perform Hugging Face summarization
+    recordHF --> evalQuality: Record Hugging Face results
+    evalQuality --> combineResults: Evaluate summary quality
+    combineResults --> saveCombined: Combine results for comparison
+    saveCombined --> End: Save combined results
+
+    state End {
+        [*] --> endState
+    }
+```
