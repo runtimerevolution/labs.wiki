@@ -129,3 +129,13 @@ For each row in our data tables, we have a reference summary and a summary.
 We use the evaluate_summary_quality function to calculate ROUGE-1, ROUGE-2, and ROUGE-L scores for these texts.
 After calculating ROUGE-1, ROUGE-2, and ROUGE-L, we take their average to get a single quality score.
 This average score gives us a balanced measure of how good the summary is compared to the reference.
+
+### Combine_results_for_comparison
+
+After scoring each and every single summary of both methods, these are put together in a single dataframe.
+
+### Save_combined_results
+
+Finally, the results are stored in a CSV file.
+
+
