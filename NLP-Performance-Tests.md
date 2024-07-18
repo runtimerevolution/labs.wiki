@@ -232,10 +232,10 @@ Despite all of these differences, the rank stayed unaltered .
 
 # Final conclusion
 
-1. **Execution Time:** SpaCy significantly outperforms Hugging Face in terms of execution speed. SpaCy takes an average of 0.36 seconds per summary compared to Hugging Face's 11.82 seconds per summary. This indicates SpaCy is much faster at generating summaries.
+**Execution Time:** SpaCy significantly outperforms Hugging Face in terms of execution speed. SpaCy takes an average of 0.36 seconds per summary compared to Hugging Face's 11.82 seconds per summary. This indicates SpaCy is much faster at generating summaries.
 
-2. **Raw Quality Results:** When comparing text quality across different metrics and reference lengths, SpaCy generally outperforms Hugging Face in average quality scores. SpaCy consistently shows higher average quality scores and lower standard deviations, suggesting more consistent performance across various text lengths.
+**Raw Quality Results:** When comparing text quality across different metrics and reference lengths, SpaCy generally outperforms Hugging Face in average quality scores. SpaCy consistently shows higher average quality scores and lower standard deviations, suggesting more consistent performance across various text lengths.
 
-3. **Processed Quality Results:** After adjusting for cases where reference lengths exceeded sample text lengths, the relative performance between SpaCy and Hugging Face saw some changes in quality ranges. However, the general rank stays the same.
+**Processed Quality Results:** After adjusting for cases where reference lengths exceeded sample text lengths, the relative performance between SpaCy and Hugging Face saw some changes in quality ranges. However, the general rank stays the same.
 
-4. **Conclusion:** Despite fluctuations in specific quality metrics, SpaCy emerges as the preferred choice for summarization tasks that prioritize speed and overall quality consistency. Hugging Face, while potentially offering more advanced summarization capabilities, lags significantly behind in terms of speed and overall efficiency. Therefore, the choice between these methods should consider the trade-off between summarization quality and computational efficiency based on specific project requirements and available resources.
+**Conclusion:** Despite fluctuations in specific quality metrics, SpaCy emerges as the preferred choice for summarization tasks that prioritize speed and overall quality consistency. Hugging Face, while potentially offering more advanced summarization capabilities, lags significantly behind in terms of speed and overall efficiency. Therefore, the choice between these methods should consider the trade-off between summarization quality and computational efficiency based on specific project requirements and available resources.
