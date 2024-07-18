@@ -166,7 +166,7 @@ The execution times indicate a significant difference in time performance betwee
 | Lower than 20% | 12 | 9 |
 
 
-| Ref Length | Method | Average Quality | Standard Deviation | Normalized Std Deviation | Score |
+| Ref Length | Method | Average Quality | Standard Deviation | Normalised Std Deviation | Score |
 | -- | -- | -- | -- | -- | -- |
 | 1000 | spacy | 73.09% | 0.27 | 0.64 | 0.58 |
 | 500 | spacy | 56.54% | 0.31 | 0.76 | 0.42 |
@@ -181,4 +181,29 @@ The execution times indicate a significant difference in time performance betwee
 | 50 | huggingface | 22.25% | 0.29 | 0.69 | 0.17 |
 | 50 | spacy | 23.79% | 0.34 | 0.89 | 0.17 |
 
+
+## Processed Quality Results
+
+| Quality Range | Spacy Count | Huggingface Count |
+| -- | -- | -- |
+| Higher than 80% | 0 | 2 |
+| Between 60% and 80% | 1 | 0 |
+| Between 40% and 60% | 7 | 4 |
+| Between 20% and 40% | 11 | 20 |
+| Lower than 20% | 12 | 9 |
+
+| Ref Length | Method | Average Quality | Standard Deviation | Normalised Std Deviation | Score |
+| -- | -- | -- | -- | -- | -- |
+| 1000 | spacy | 52.91% | 0.14 | 0.35 | 0.47 |
+| 500 | spacy | 39.16% | 0.09 | 0.12 | 0.38 |
+| 1000 | huggingface | 35.56% | 0.14 | 0.35 | 0.31 |
+| 500 | huggingface | 30.74% | 0.08 | 0.07 | 0.30 |
+| 200 | huggingface | 29.97% | 0.10 | 0.20 | 0.28 |
+| 300 | huggingface | 40.60% | 0.28 | 0.97 | 0.28 |
+| 300 | spacy | 25.46% | 0.08 | 0.11 | 0.25 |
+| 100 | huggingface | 26.43% | 0.13 | 0.33 | 0.24 |
+| 200 | spacy | 23.51% | 0.13 | 0.30 | 0.21 |
+| 100 | spacy | 20.09% | 0.09 | 0.12 | 0.19 |
+| 50 | huggingface | 22.25% | 0.29 | 1.00 | 0.15 |
+| 50 | spacy | 11.09% | 0.06 | 0.00 | 0.11 |
 
