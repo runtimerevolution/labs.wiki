@@ -156,6 +156,9 @@ The execution times indicate a significant difference in time performance betwee
 
 ## Raw Quality Results
 
+### Comparison of Text Quality Ranges
+
+The table below presents a comparative analysis of text quality distribution for the two summarisation methods: Spacy and Huggingface. The quality of text is categorised into five distinct ranges based on percentage scores, with each range representing a different level of text quality.
 
 | Quality Range | Spacy Count | Huggingface Count |
 | -- | -- | -- |
@@ -165,6 +168,11 @@ The execution times indicate a significant difference in time performance betwee
 | Between 20% and 40% | 12 | 25 |
 | Lower than 20% | 12 | 9 |
 
+As we can see, the spacy summarisation method takes the lead, with the highest count of top quality performance cases.
+
+### Comparative Analysis of Text Quality Metrics Across Different Reference Lengths
+
+The table below provides a detailed comparison of text quality metrics for two NLP summarisation methods across various reference lengths. The key metrics analysed are Average Quality, Standard Deviation, Normalized Standard Deviation, in order to calculate the Score.
 
 | Ref Length | Method | Average Quality | Standard Deviation | Normalised Std Deviation | Score |
 | -- | -- | -- | -- | -- | -- |
@@ -181,6 +189,7 @@ The execution times indicate a significant difference in time performance betwee
 | 50 | huggingface | 22.25% | 0.29 | 0.69 | 0.17 |
 | 50 | spacy | 23.79% | 0.34 | 0.89 | 0.17 |
 
+The data reveals that Spacy generally produces higher average quality scores than Huggingface across most reference lengths, with notable differences in standard deviations and normalized deviations, indicating varying levels of consistency in quality assessment between the two methods.
 
 ## Processed Quality Results
 
