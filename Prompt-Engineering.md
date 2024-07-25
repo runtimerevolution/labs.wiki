@@ -33,6 +33,7 @@ Modular Prompts: Use modular prompts to build complex code incrementally. This c
 Step 1: Write a Python function to fetch the HTML content of a web page given its URL.
 Step 2: Write a Python function to parse the HTML content and extract all the links.
 `
+
 6. Prompt Patterns
 Code Comments: Use comments in the prompt to explain the code structure and logic. For example, "Write a Python function that calculates the factorial of a number. # The function should use recursion."
 Documentation Style: Frame the prompt in a documentation style, such as including a docstring. 
