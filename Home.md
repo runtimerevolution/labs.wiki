@@ -15,4 +15,5 @@ Welcome to the labs wiki!
 <tr><td>[[Tokenization]]</td><td></td></tr>
 <tr><td>[[Vector Database]]</td><td></td></tr>
 <tr><td>[[Prompt-Engineering]]</td><td></td></tr>
+<tr><td>[[Structured Outputs]]</td><td></td></tr>
 </table>
