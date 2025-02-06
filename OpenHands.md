@@ -1,13 +1,13 @@
 OpenHands is an open-source AI-powered platform designed to assist in software development.
 
-There are multiple ways OpenHands can be used
+# Testing OpenHands
+## Usage
+There are multiple ways OpenHands can be used:
 - [GUI Mode](https://docs.all-hands.dev/modules/usage/how-to/gui-mode)
 - [CLI Mode](https://docs.all-hands.dev/modules/usage/how-to/cli-mode)
 - [Headless Mode](https://docs.all-hands.dev/modules/usage/how-to/headless-mode)
 - [GitHub Actions](https://docs.all-hands.dev/modules/usage/how-to/github-action)
 
-# Testing OpenHands
-## Usage
 To evaluate OpenHands' usability, we tested its functionality through GitHub Actions.
 
 ## Models
