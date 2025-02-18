@@ -1,7 +1,6 @@
 OpenHands is an open-source AI-powered platform designed to assist in software development.
 
-# Testing OpenHands
-## Usage
+# Usage
 There are multiple ways OpenHands can be used:
 - [GUI Mode](https://docs.all-hands.dev/modules/usage/how-to/gui-mode)
 - [CLI Mode](https://docs.all-hands.dev/modules/usage/how-to/cli-mode)
@@ -10,7 +9,7 @@ There are multiple ways OpenHands can be used:
 
 To evaluate OpenHands' usability, we tested its functionality through GitHub Actions.
 
-## Models
+# Models
 The models considered for our tests were the following:
 - GPT-4o (OpenAI)
 - Claude 3.5 Sonnet (Anthropic)
@@ -19,13 +18,12 @@ Both models are recommended in the OpenHands documentation, with Claude 3.5 Sonn
 
 The same set of global instructions and test case descriptions was used for each model. Additional requests to OpenHands were based on each model's outputs, leading to variations in the instructions given to OpenHands.
 
-## OpenHands global instructions
+# OpenHands global instructions
+When using the OpenHands GitHub Action, we can define global instructions for the AI agent by writing them in a file named .openhands_instructions, located in the project's root directory.
 
-When using the OpenHands GitHub Action, we can define global instructions for the AI agent by writing them in a file named .openhands_instructions at the root of the project. Here are the instructions used for this testing process:
+In both test cases we present, the instructions remain the same, except for the addition of an 'Overview' section, where we provide a brief description of the project.
 
-### Overview
-This is a Python repository for Revent, a photo contest API built using the Django framework and the strawberry GraphQL library.
-
+```
 ### Instructions for OpenHands AI Agent
 1. **Setup Development Environment**: Run `poetry install --no-root` to install the required packages for the project before making any changes. Ensure all dependencies are properly installed.
 2. **Understand the Problem Statement**: Carefully read the problem statement provided in the issue description.
@@ -49,9 +47,15 @@ This is a Python repository for Revent, a photo contest API built using the Djan
 ### Final Steps
 - After completing the changes, finalize the task by marking it as complete.
 - Provide evidence of the changes by including the file path and content of the created or modified files in the completion message.
+```
 
-## Test cases
-Each test case corresponds to an issue created in the repository, which we tasked OpenHands with solving. For each test case we added the pull requests that contain the solutions that OpenHands produced with each model.
+# Test cases
+## Test case #1 - Implementing new features on an existing repository
+In this test case, we used OpenHands to add new features to Revent, a photo contest API built with Django and the Strawberry GraphQL library. 
+
+The goal of this test case was not only to understand how OpenHands works but also to evaluate its performance with the previously referenced LLMs in terms of response quality.
+
+Here, we present two of these functionalities, their corresponding GitHub issues, and the responses from each model.
 
 ### Issue #1 - Add timestamps to models
 
@@ -95,7 +99,7 @@ The response must be ordered by the date the contest ended.
 - **GPT:** https://github.com/runtimerevolution/revent-api/pull/180 (Note: The last three commits were done using **Claude**)
 - **Claude:** https://github.com/runtimerevolution/revent-api/pull/187
 
-## Conclusions
+### Conclusions
 
 Overall, OpenHands produced better results when using **Claude** compared to **GPT**. The solutions generated with **Claude** required fewer iterations and were more accurate from the start. For example, while solving issue #2, **GPT** needed 51 commits to reach a working solution, whereas **Claude** achieved the same in just one commit.
 
@@ -113,6 +117,22 @@ GPT also showed several issues interpreting requested changes, leading to incorr
     - Example #3: Alternative approach to what we tried in example #1 but same output. It also broke the `ContestType` class. [Instructions](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2621278159)/[Changes](https://github.com/runtimerevolution/revent-api/pull/180/commits/d7d6ddb5f12aafedfbc08efa89be1849daf47159).
 - When asked to rollback the last commit, it added content to the `README.md` file for unknown reasons. [Instructions](https://github.com/runtimerevolution/revent-api/pull/180#issuecomment-2619603926)/[Changes](https://github.com/runtimerevolution/revent-api/pull/180/commits/b2de3935a22adc4a0ff4391335d43a2412ab3d8f). For reference, [The commit we asked to rollback](https://github.com/runtimerevolution/revent-api/pull/180/commits/5173605fae50bbbbc3cdf25822526ce62894662c).
 - When asked to remove a query was duplicated and also badly implemented, instead it removed it and created again. [Instructions](https://github.com/runtimerevolution/revent-api/pull/180#discussion_r1934177373)/[Changes](https://github.com/runtimerevolution/revent-api/pull/180/commits/489443769ea3cb5ff2608d3d83a4781225d2bce9). 
+
+## Test case #2 - Start a project from scratch
+In this test case, we used OpenHands to build a user authentication and management system API from scratch using the Django framework. We exclusively utilised the Claude LLM for this project. The goal was to assess OpenHands' capability to initiate a project from the ground up and its effectiveness in addressing larger-scale problems. The results and challenges encountered during this test are detailed in the repository, which can be found [here](https://github.com/cld-vasconcelos/auth-system-openhands).
+
+
+### Conclusions
+At the end of the test case, we successfully started a project from scratch and achieved the following:
+- Project setup
+- Database model design and implementation
+- Views creation
+- Documentation (both README.md and Swagger)
+- GitHub workflow for automated testing
+
+However, we encountered a couple of limitations:
+- __init__.py Files: OpenHands was unable to create __init__.py files when creating new directories. When instructed, OpenHands recognized the issue and attempted to add the files but encountered an error when committing the changes.
+- Makefile Indentation: Although OpenHands successfully created a Makefile, it did so with incorrect indentation. Despite being provided specific instructions on how to fix this, OpenHands could not correct the indentation. Additionally, when asked to add new commands to the Makefile, OpenHands generated the correct response but failed to update the file itself. This may be indicative of a bug in the platform.
 
 # References
 - [OpenHands github repository](https://github.com/All-Hands-AI/OpenHands)
