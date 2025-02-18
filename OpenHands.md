@@ -119,7 +119,7 @@ GPT also showed several issues interpreting requested changes, leading to incorr
 - When asked to remove a query was duplicated and also badly implemented, instead it removed it and created again. [Instructions](https://github.com/runtimerevolution/revent-api/pull/180#discussion_r1934177373)/[Changes](https://github.com/runtimerevolution/revent-api/pull/180/commits/489443769ea3cb5ff2608d3d83a4781225d2bce9). 
 
 ## Test case #2 - Start a project from scratch
-In this test case, we used OpenHands to build a user authentication and management system API from scratch using the Django framework. We exclusively utilised the Claude LLM for this project. The goal was to assess OpenHands' capability to initiate a project from the ground up and its effectiveness in addressing larger-scale problems. The results and challenges encountered during this test are detailed in the repository, which can be found [here](https://github.com/cld-vasconcelos/auth-system-openhands).
+In this test case, we used OpenHands to build a user authentication and management system API from scratch using the Django framework. We exclusively utilised the **Claude** LLM for this project. The goal was to assess OpenHands' capability to initiate a project from the ground up and its effectiveness in addressing larger-scale problems. The results and challenges encountered during this test are detailed in the repository, which can be found [here](https://github.com/cld-vasconcelos/auth-system-openhands).
 
 
 ### Conclusions
