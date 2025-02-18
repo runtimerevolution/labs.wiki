@@ -127,7 +127,7 @@ At the end of the test case, we successfully started a project from scratch and 
 - Project setup
 - Database model design and implementation
 - Views creation
-- Documentation (both README.md and Swagger)
+- Documentation (`README.md`, `Swagger`)
 - GitHub workflow for automated testing
 
 However, we encountered a couple of limitations:
