@@ -131,8 +131,8 @@ At the end of the test case, we successfully started a project from scratch and 
 - GitHub workflow for automated testing
 
 However, we encountered a couple of limitations:
-- __init__.py Files: OpenHands was unable to create __init__.py files when creating new directories. When instructed, OpenHands recognized the issue and attempted to add the files but encountered an error when committing the changes.
-- Makefile Indentation: Although OpenHands successfully created a Makefile, it did so with incorrect indentation. Despite being provided specific instructions on how to fix this, OpenHands could not correct the indentation. Additionally, when asked to add new commands to the Makefile, OpenHands generated the correct response but failed to update the file itself. This may be indicative of a bug in the platform.
+- OpenHands was unable to create `__init__.py` files when creating new directories. When instructed, OpenHands recognized the issue and attempted to add the files but encountered an error when committing the changes.
+- Although OpenHands successfully created a `Makefile`, it did so with incorrect indentation. Despite being provided specific instructions on how to fix this, OpenHands could not correct the indentation. Additionally, when asked to add new commands to the `Makefile`, OpenHands generated the correct response but failed to update the file itself.
 
 # References
 - [OpenHands github repository](https://github.com/All-Hands-AI/OpenHands)
